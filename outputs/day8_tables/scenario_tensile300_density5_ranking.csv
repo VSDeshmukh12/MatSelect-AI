@@ -1,0 +1,7 @@
+Rank,Material_Name,closeness,Material_Category,n_rows,weight_coverage,criteria_not_applicable,criteria_questionable_used,criteria_dropped_by_mode,evidence,comparability,twin_cluster,gap_to_next,close_to_next,tied_with_neighbour,rank_p05,rank_p95,top1_share,order_stability_vs_next,order_unstable_vs_next,Flags,Rank interval (5-95%)
+1,Carbon Fiber Reinforced Polymer (CFRP),0.544094,Composite,41,1.0,,Yield_Strength_MPa,,LIMITED,full,,0.007962,True,False,1.0,3.0,0.724,0.758,True,CLOSE UNSTABLE Q,1.0-3.0
+2,Aluminum 7075,0.536132,Non-Ferrous Metal,41,1.0,,,,OK,full,,0.003048,True,False,1.0,3.0,0.198,0.686,True,CLOSE UNSTABLE,1.0-3.0
+3,Titanium Ti-6Al-4V,0.533084,Alloy,50,1.0,,,,OK,full,,0.109105,False,False,1.0,3.0,0.078,1.0,False,,1.0-3.0
+4,Glass Fiber Reinforced Polymer (GFRP),0.423979,Composite,41,1.0,,Yield_Strength_MPa,,LIMITED,full,,0.058794,False,False,4.0,4.0,0.0,1.0,False,Q,4.0-4.0
+5,Aluminum Metal Matrix Composite,0.365185,Composite,37,1.0,,Yield_Strength_MPa,,LIMITED,full,,0.07385,False,False,5.0,5.0,0.0,1.0,False,Q,5.0-5.0
+6,Silicon Carbide (SiC),0.291335,Ceramic,42,0.8443,Yield_Strength_MPa,Fatigue_Strength_MPa,,LIMITED,PARTIAL criteria set - score not strictly comparable with full-coverage grades,,,False,False,6.0,6.0,0.0,,False,PARTIAL Q,6.0-6.0

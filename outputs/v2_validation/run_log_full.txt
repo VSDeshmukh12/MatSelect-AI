@@ -1,0 +1,11 @@
+ENV {"python": "3.13.17", "sklearn": "1.8.0", "numpy": "2.5.3", "pandas": "3.0.5", "joblib": "1.6.0", "dataset_sha256": "44fd3670bbd16e609fdb74febe9cfb23ac5bd891d51b2ea57cb3ee8bb14eda25", "n_rows": 1000, "n_grades": 24, "alpha": 0.1, "grade_seeds": [42, 43, 44, 45, 46], "random_seeds": [42, 43, 44], "nested_seeds": [42, 43], "bootstrap_B": 1000}
+594 outer-fold tasks to run
+[Parallel(n_jobs=2)]: Using backend LokyBackend with 2 concurrent workers.
+[Parallel(n_jobs=2)]: Done  14 tasks      | elapsed:  2.9min
+[Parallel(n_jobs=2)]: Done  68 tasks      | elapsed: 13.8min
+[Parallel(n_jobs=2)]: Done 158 tasks      | elapsed: 43.9min
+[Parallel(n_jobs=2)]: Done 284 tasks      | elapsed: 48.4min
+[Parallel(n_jobs=2)]: Done 488 tasks      | elapsed: 52.1min
+[Parallel(n_jobs=2)]: Done 594 out of 594 | elapsed: 53.3min finished
+finished in 3199s
+wrote /home/claude/work/upgraded/outputs/v2_validation/validation_summary.json

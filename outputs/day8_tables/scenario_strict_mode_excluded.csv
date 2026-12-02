@@ -1,0 +1,4 @@
+grade,reason
+Alumina Ceramic (Al2O3),mode 'strict': criteria not available/applicable: ['Yield_Strength_MPa']
+Silicon Carbide (SiC),mode 'strict': criteria not available/applicable: ['Yield_Strength_MPa']
+Zirconia Ceramic (ZrO2),mode 'strict': criteria not available/applicable: ['Yield_Strength_MPa']

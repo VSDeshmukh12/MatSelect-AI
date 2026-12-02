@@ -1,0 +1,27 @@
+{
+  "figure_sources": "Generated from project code, dataset, models, and outputs; no invented numerical values.",
+  "fig1": "Matplotlib architecture based on documented system pipeline.",
+  "fig2": "Matplotlib workflow based on implemented AHP-TOPSIS stages.",
+  "fig3": {
+    "source": "src/shap_explainer.py",
+    "model": "Random Forest",
+    "target": "Tensile_Strength_MPa",
+    "instances": 30,
+    "coalitions": 512
+  },
+  "fig4": "outputs/model_metrics.json",
+  "fig5": "outputs/model_metrics.json",
+  "fig6": "held-out test split + EMSI mapping",
+  "fig7": {
+    "profile": "Automotive Lightweight",
+    "AHP_CR": 0.024923352326881292,
+    "distinct_material_grades": 5
+  },
+  "fig8": {
+    "perturbations": [
+      -0.2,
+      0.2
+    ],
+    "stability_rate": 1.0
+  }
+}

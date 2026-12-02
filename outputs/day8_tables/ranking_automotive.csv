@@ -1,0 +1,25 @@
+Rank,Material_Name,closeness,Material_Category,n_rows,weight_coverage,criteria_not_applicable,criteria_questionable_used,criteria_dropped_by_mode,evidence,comparability,twin_cluster,gap_to_next,close_to_next,tied_with_neighbour,rank_p05,rank_p95,top1_share,order_stability_vs_next,order_unstable_vs_next,Flags,Rank interval (5-95%)
+1,Carbon Fiber Reinforced Polymer (CFRP),0.66237,Composite,41,1.0,,Yield_Strength_MPa,,LIMITED,full,,0.028479,False,False,1.0,1.0,1.0,1.0,False,Q,1.0-1.0
+2,Titanium Ti-6Al-4V,0.633891,Alloy,50,1.0,,,,OK,full,,0.012229,False,False,2.0,2.0,0.0,0.978,False,,2.0-2.0
+3,Aluminum 7075,0.621662,Non-Ferrous Metal,41,1.0,,,,OK,full,,0.049,False,False,3.0,3.0,0.0,1.0,False,,3.0-3.0
+4,Glass Fiber Reinforced Polymer (GFRP),0.572662,Composite,41,1.0,,Yield_Strength_MPa,,LIMITED,full,,0.007817,True,False,4.0,4.0,0.0,0.97,False,CLOSE Q,4.0-4.0
+5,Magnesium AZ31,0.564845,Non-Ferrous Metal,40,1.0,,,,OK,full,,0.01675,False,False,5.0,5.0,0.0,1.0,False,,5.0-5.0
+6,High Carbon Steel,0.548095,Ferrous Metal,43,1.0,,,,OK,full,A,0.006465,True,False,6.0,7.0,0.0,0.94,False,CLOSE TWIN-A,6.0-7.0
+7,Aluminum 6061,0.54163,Non-Ferrous Metal,31,1.0,,,,OK,full,,0.014225,False,False,6.0,7.0,0.0,1.0,False,,6.0-7.0
+8,Aluminum Metal Matrix Composite,0.527405,Composite,37,1.0,,Yield_Strength_MPa,,LIMITED,full,,0.013056,False,False,8.0,8.0,0.0,1.0,False,Q,8.0-8.0
+9,Polyethylene HDPE,0.514349,Polymer,54,1.0,,,,OK,full,B,0.001107,True,False,9.0,11.0,0.0,0.81,True,CLOSE UNSTABLE TWIN-B,9.0-11.0
+10,Polypropylene,0.513242,Polymer,47,1.0,,,,OK,full,B,0.00065,True,False,9.0,12.0,0.0,0.63,True,CLOSE UNSTABLE TWIN-B,9.0-12.0
+11,Nylon 6/6,0.512592,Polymer,42,1.0,,,,OK,full,,0.00159,True,False,9.0,12.0,0.0,0.766,True,CLOSE UNSTABLE,9.0-12.0
+12,Silicon Carbide (SiC),0.511002,Ceramic,42,0.8982,Yield_Strength_MPa,Fatigue_Strength_MPa,,LIMITED,PARTIAL criteria set - score not strictly comparable with full-coverage grades,,0.00364,True,False,9.0,13.0,0.0,0.922,False,CLOSE PARTIAL Q,9.0-13.0
+13,Polycarbonate,0.507362,Polymer,39,1.0,,,,OK,full,,0.007895,True,False,12.0,13.0,0.0,0.98,False,CLOSE,12.0-13.0
+14,Medium Carbon Steel,0.499467,Ferrous Metal,38,1.0,,,,OK,full,A,0.036057,False,False,14.0,14.0,0.0,1.0,False,TWIN-A,14.0-14.0
+15,PTFE (Teflon),0.46341,Polymer,36,1.0,,,,OK,full,,0.001606,True,False,15.0,16.0,0.0,0.738,True,CLOSE UNSTABLE,15.0-16.0
+16,Alumina Ceramic (Al2O3),0.461804,Ceramic,41,0.8982,Yield_Strength_MPa,Fatigue_Strength_MPa,,LIMITED,PARTIAL criteria set - score not strictly comparable with full-coverage grades,,0.024902,False,False,15.0,16.0,0.0,1.0,False,PARTIAL Q,15.0-16.0
+17,Low Carbon Steel,0.436902,Ferrous Metal,42,1.0,,,,OK,full,A,0.022219,False,False,17.0,17.0,0.0,1.0,False,TWIN-A,17.0-17.0
+18,Zirconia Ceramic (ZrO2),0.414683,Ceramic,47,0.8982,Yield_Strength_MPa,Fatigue_Strength_MPa,,LIMITED,PARTIAL criteria set - score not strictly comparable with full-coverage grades,,0.001841,True,False,18.0,22.0,0.0,0.626,True,CLOSE UNSTABLE PARTIAL Q,18.0-22.0
+19,Cast Iron,0.412842,Ferrous Metal,45,1.0,,Yield_Strength_MPa,,LIMITED,full,,0.000247,True,False,18.0,22.0,0.0,0.6,True,CLOSE UNSTABLE Q,18.0-22.0
+20,Stainless Steel 316,0.412595,Alloy,46,1.0,,Fatigue_Strength_MPa,,LIMITED,full,C,0.000216,True,False,18.0,22.0,0.0,0.546,True,CLOSE UNSTABLE TWIN-C Q,18.0-22.0
+21,Stainless Steel 304,0.412379,Alloy,35,1.0,,Fatigue_Strength_MPa,,LIMITED,full,C,0.001144,True,False,18.0,22.0,0.0,0.614,True,CLOSE UNSTABLE TWIN-C Q,18.0-22.0
+22,Nickel Alloy Inconel 625,0.411235,Alloy,46,1.0,,,,OK,full,,0.046482,False,False,18.0,22.0,0.0,1.0,False,,18.0-22.0
+23,Brass,0.364753,Alloy,44,1.0,,,,OK,full,,0.016505,False,False,23.0,23.0,0.0,1.0,False,,23.0-23.0
+24,Copper,0.348248,Non-Ferrous Metal,32,1.0,,,,OK,full,,,False,False,24.0,24.0,0.0,,False,,24.0-24.0

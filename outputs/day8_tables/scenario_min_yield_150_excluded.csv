@@ -1,0 +1,9 @@
+grade,reason
+Alumina Ceramic (Al2O3),min_yield constraint not evaluable: yield strength is not defined for this grade (Day 5 mask N)
+Nylon 6/6,"fails hard constraint(s) on grade mean - min_yield 150: grade mean 70.84, 0% of rows pass"
+PTFE (Teflon),"fails hard constraint(s) on grade mean - min_yield 150: grade mean 17.04, 0% of rows pass"
+Polycarbonate,"fails hard constraint(s) on grade mean - min_yield 150: grade mean 60.31, 0% of rows pass"
+Polyethylene HDPE,"fails hard constraint(s) on grade mean - min_yield 150: grade mean 24.16, 0% of rows pass"
+Polypropylene,"fails hard constraint(s) on grade mean - min_yield 150: grade mean 29.33, 0% of rows pass"
+Silicon Carbide (SiC),min_yield constraint not evaluable: yield strength is not defined for this grade (Day 5 mask N)
+Zirconia Ceramic (ZrO2),min_yield constraint not evaluable: yield strength is not defined for this grade (Day 5 mask N)

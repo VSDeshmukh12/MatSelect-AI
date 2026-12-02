@@ -1,0 +1,11 @@
+rank,grade,next_grade,next_rank,gap,exact_tie,close,order_kept_share,unstable
+2,Carbon Fiber Reinforced Polymer (CFRP),High Carbon Steel,3,0.001217,False,True,0.552,True
+6,Zirconia Ceramic (ZrO2),Stainless Steel 316,7,0.003482,False,True,0.636,True
+7,Stainless Steel 316,Stainless Steel 304,8,0.003441,False,True,0.698,True
+11,Glass Fiber Reinforced Polymer (GFRP),Aluminum Metal Matrix Composite,12,0.000937,False,True,0.548,True
+14,Brass,Magnesium AZ31,15,0.003698,False,True,0.892,True
+18,Alumina Ceramic (Al2O3),Polyethylene HDPE,19,0.000572,False,True,0.59,True
+19,Polyethylene HDPE,Polypropylene,20,0.006702,False,True,1.0,False
+20,Polypropylene,Nylon 6/6,21,0.002817,False,True,1.0,False
+21,Nylon 6/6,Copper,22,0.000264,False,True,0.488,True
+22,Copper,Polycarbonate,23,0.006127,False,True,1.0,False

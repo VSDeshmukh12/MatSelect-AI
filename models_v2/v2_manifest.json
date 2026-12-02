@@ -1,0 +1,88 @@
+{
+  "sklearn_version": "1.8.0",
+  "dataset_sha256": "44fd3670bbd16e609fdb74febe9cfb23ac5bd891d51b2ea57cb3ee8bb14eda25",
+  "seed": 42,
+  "bundles": {
+    "RandomForest_tuned": {
+      "file": "RandomForest_tuned.joblib",
+      "sha256": "8c7c3047900a124e57d7968f1df7b7ed2b7afb8c540b6f6eb515611fedb2d2c4",
+      "chosen_params": {
+        "max_depth": 4,
+        "min_samples_leaf": 20,
+        "max_features": 0.5
+      },
+      "conformal_q_90_gradewise": {
+        "Tensile_Strength_MPa": 321.9659333240924,
+        "Yield_Strength_MPa": 304.2723862575356,
+        "Hardness_HB": 275.1449332393031,
+        "Fatigue_Strength_MPa": 176.2741301912747,
+        "Thermal_Conductivity_W_mK": 119.11614833121125
+      }
+    },
+    "GradientBoosting_tuned": {
+      "file": "GradientBoosting_tuned.joblib",
+      "sha256": "7ddd465b91e54a095fb360a91b82f973ea562c8ce8919accda22de216b5cbe81",
+      "chosen_params": {
+        "n_estimators": 300,
+        "learning_rate": 0.02,
+        "max_depth": 2,
+        "subsample": 0.7,
+        "min_samples_leaf": 10
+      },
+      "conformal_q_90_gradewise": {
+        "Tensile_Strength_MPa": 343.2452917229631,
+        "Yield_Strength_MPa": 347.9310323508966,
+        "Hardness_HB": 316.65018673233544,
+        "Fatigue_Strength_MPa": 169.3333169652625,
+        "Thermal_Conductivity_W_mK": 132.1356002392634
+      }
+    },
+    "ExtraTrees_tuned": {
+      "file": "ExtraTrees_tuned.joblib",
+      "sha256": "e4115ddd21c9c5aba7a1f5708a0a81274fa14efb6604d1928ae239a6fea73731",
+      "chosen_params": {
+        "min_samples_leaf": 3,
+        "max_features": 1.0
+      },
+      "conformal_q_90_gradewise": {
+        "Tensile_Strength_MPa": 328.2658888888887,
+        "Yield_Strength_MPa": 300.63839715007214,
+        "Hardness_HB": 276.95463835978876,
+        "Fatigue_Strength_MPa": 159.28302605820093,
+        "Thermal_Conductivity_W_mK": 98.51714295214049
+      }
+    },
+    "Ridge_tuned": {
+      "file": "Ridge_tuned.joblib",
+      "sha256": "d824a47f3dbfed7be19b15bc60e4789d474fb5bad91503e4f658d9df16d0aa48",
+      "chosen_params": {
+        "alpha": 100.0
+      },
+      "conformal_q_90_gradewise": {
+        "Tensile_Strength_MPa": 276.9365630000126,
+        "Yield_Strength_MPa": 267.91161896784115,
+        "Hardness_HB": 484.2472999735654,
+        "Fatigue_Strength_MPa": 141.0413896610716,
+        "Thermal_Conductivity_W_mK": 138.1377395069115
+      }
+    },
+    "ANN_MLP_scaledY_tuned": {
+      "file": "ANN_MLP_scaledY_tuned.joblib",
+      "sha256": "deb5baecaab2d9ba9dba08a929c790bb036c30ba7df3a989fe2f80015c636a75",
+      "chosen_params": {
+        "hidden": [
+          32,
+          16
+        ],
+        "alpha": 0.1
+      },
+      "conformal_q_90_gradewise": {
+        "Tensile_Strength_MPa": 291.72844138284836,
+        "Yield_Strength_MPa": 328.8650759158674,
+        "Hardness_HB": 458.4304236955189,
+        "Fatigue_Strength_MPa": 151.15496743450396,
+        "Thermal_Conductivity_W_mK": 131.1841599688184
+      }
+    }
+  }
+}

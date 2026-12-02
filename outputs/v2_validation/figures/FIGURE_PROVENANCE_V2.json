@@ -1,0 +1,10 @@
+{
+  "source": "outputs/v2_validation/validation_summary.json",
+  "source_sha256": "3cab39640190e1082e9c6293d1188784c75cea4081bdafd539e1313a503022a2",
+  "figures": [
+    "fig_v2_r2_by_protocol.png",
+    "fig_v2_tuned_vs_default.png",
+    "fig_v2_interval_coverage.png"
+  ],
+  "note": "All plotted values are read from the source file; no hard-coded numbers. Synthetic data."
+}

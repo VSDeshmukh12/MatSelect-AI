@@ -1,0 +1,17 @@
+Rank,Material_Name,closeness,Material_Category,n_rows,weight_coverage,criteria_not_applicable,criteria_questionable_used,criteria_dropped_by_mode,evidence,comparability,twin_cluster,gap_to_next,close_to_next,tied_with_neighbour,rank_p05,rank_p95,top1_share,order_stability_vs_next,order_unstable_vs_next,Flags,Rank interval (5-95%)
+1,High Carbon Steel,0.677816,Ferrous Metal,43,1.0,,,,OK,full,A,0.065154,False,False,1.0,1.0,1.0,1.0,False,TWIN-A,1.0-1.0
+2,Titanium Ti-6Al-4V,0.612662,Alloy,50,1.0,,,,OK,full,,0.020728,False,False,2.0,2.0,0.0,0.998,False,,2.0-2.0
+3,Medium Carbon Steel,0.591934,Ferrous Metal,38,1.0,,,,OK,full,A,0.019663,False,False,3.0,3.0,0.0,0.98,False,TWIN-A,3.0-3.0
+4,Carbon Fiber Reinforced Polymer (CFRP),0.572271,Composite,41,1.0,,Yield_Strength_MPa,,LIMITED,full,,0.036054,False,False,4.0,4.0,0.0,1.0,False,Q,4.0-4.0
+5,Aluminum 7075,0.536217,Non-Ferrous Metal,41,1.0,,,,OK,full,,0.04108,False,False,5.0,5.0,0.0,1.0,False,,5.0-5.0
+6,Low Carbon Steel,0.495137,Ferrous Metal,42,1.0,,,,OK,full,A,0.013673,False,False,6.0,6.0,0.0,1.0,False,TWIN-A,6.0-6.0
+7,Stainless Steel 304,0.481464,Alloy,35,1.0,,Fatigue_Strength_MPa,,LIMITED,full,C,5.9e-05,True,False,7.0,8.0,0.0,0.512,True,CLOSE UNSTABLE TWIN-C Q,7.0-8.0
+8,Stainless Steel 316,0.481405,Alloy,46,1.0,,Fatigue_Strength_MPa,,LIMITED,full,C,0.007865,True,False,7.0,8.0,0.0,0.966,False,CLOSE TWIN-C Q,7.0-8.0
+9,Glass Fiber Reinforced Polymer (GFRP),0.47354,Composite,41,1.0,,Yield_Strength_MPa,,LIMITED,full,,0.016936,False,False,8.950000000000003,9.0,0.0,1.0,False,Q,9.0-9.0
+10,Magnesium AZ31,0.456604,Non-Ferrous Metal,40,1.0,,,,OK,full,,0.002907,True,False,10.0,11.0,0.0,0.91,False,CLOSE,10.0-11.0
+11,Aluminum 6061,0.453697,Non-Ferrous Metal,31,1.0,,,,OK,full,,0.013497,False,False,10.0,11.0,0.0,1.0,False,,10.0-11.0
+12,Cast Iron,0.4402,Ferrous Metal,45,1.0,,Yield_Strength_MPa,,LIMITED,full,,0.003108,True,False,12.0,13.0,0.0,0.832,True,CLOSE UNSTABLE Q,12.0-13.0
+13,Brass,0.437092,Alloy,44,1.0,,,,OK,full,,0.006313,True,False,12.0,14.0,0.0,0.948,False,CLOSE,12.0-14.0
+14,Aluminum Metal Matrix Composite,0.430779,Composite,37,1.0,,Yield_Strength_MPa,,LIMITED,full,,0.012215,False,False,13.0,15.0,0.0,0.938,False,Q,13.0-15.0
+15,Nickel Alloy Inconel 625,0.418564,Alloy,46,1.0,,,,OK,full,,0.021666,False,False,14.0,15.0,0.0,1.0,False,,14.0-15.0
+16,Copper,0.396898,Non-Ferrous Metal,32,1.0,,,,OK,full,,,False,False,16.0,16.0,0.0,,False,,16.0-16.0

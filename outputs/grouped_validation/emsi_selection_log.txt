@@ -1,0 +1,26 @@
+
+=== Original random row-wise split (historical, leakage-prone) ===
+Tensile_Strength_MPa         -> RandomForest      R2=0.949 (N/A (leakage-prone protocol; do not use))
+Yield_Strength_MPa           -> GradientBoosting  R2=0.934 (N/A (leakage-prone protocol; do not use))
+Hardness_HB                  -> GradientBoosting  R2=0.996 (N/A (leakage-prone protocol; do not use))
+Fatigue_Strength_MPa         -> RandomForest      R2=0.942 (N/A (leakage-prone protocol; do not use))
+Thermal_Conductivity_W_mK    -> RandomForest      R2=0.996 (N/A (leakage-prone protocol; do not use))
+best single model by mean R2: RandomForest
+
+=== Grade-wise validation, 6-fold (unseen grades; primary) ===
+Tensile_Strength_MPa         -> GradientBoosting  R2=0.453 (WEAK)
+Yield_Strength_MPa           -> GradientBoosting  R2=0.392 (WEAK)
+Hardness_HB                  -> GradientBoosting  R2=0.716 (MODEST) [TIE within 1 SD]
+Fatigue_Strength_MPa         -> GradientBoosting  R2=0.544 (MODEST)
+Thermal_Conductivity_W_mK    -> RandomForest      R2=0.059 (VERY WEAK) [TIE within 1 SD]
+best single model by mean R2: GradientBoosting
+
+=== Grade-wise validation, leave-one-grade-out (unseen grades) ===
+Tensile_Strength_MPa         -> RandomForest      R2=0.589 (MODEST)
+Yield_Strength_MPa           -> GradientBoosting  R2=0.509 (MODEST)
+Hardness_HB                  -> GradientBoosting  R2=0.756 (MODEST)
+Fatigue_Strength_MPa         -> GradientBoosting  R2=0.648 (MODEST)
+Thermal_Conductivity_W_mK    -> RandomForest      R2=0.279 (WEAK)
+best single model by mean R2: GradientBoosting
+
+wrote: {'grouped': 'outputs/grouped_validation/emsi_selection_grouped.json', 'grouped_logo': 'outputs/grouped_validation/emsi_selection_grouped_logo.json', 'random_split_historical': 'outputs/grouped_validation/emsi_selection_random_split_historical.json'}

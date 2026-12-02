@@ -1,0 +1,8 @@
+rank,grade,next_grade,next_rank,gap,exact_tie,close,order_kept_share,unstable
+7,Stainless Steel 316,Stainless Steel 304,8,0.002119,False,True,0.662,True
+8,Stainless Steel 304,Glass Fiber Reinforced Polymer (GFRP),9,0.004494,False,True,0.76,True
+9,Glass Fiber Reinforced Polymer (GFRP),Zirconia Ceramic (ZrO2),10,0.005516,False,True,0.824,True
+19,Polyethylene HDPE,Nylon 6/6,20,0.000379,False,True,0.77,True
+20,Nylon 6/6,Polypropylene,21,0.001577,False,True,1.0,False
+21,Polypropylene,Polycarbonate,22,0.004032,False,True,1.0,False
+22,Polycarbonate,Copper,23,0.000429,False,True,0.5,True

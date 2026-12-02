@@ -1,0 +1,88 @@
+{
+  "protocol": "random_split_original",
+  "protocol_label": "Original random row-wise split (historical, leakage-prone)",
+  "metric_weights": {
+    "R2": 0.5,
+    "MAE": 0.25,
+    "RMSE": 0.25
+  },
+  "synthetic_data_notice": "Metrics come from synthetic data; this is not external or real-world validation.",
+  "properties": {
+    "Tensile_Strength_MPa": {
+      "selected_model": "RandomForest",
+      "emsi_scores": {
+        "RandomForest": 1.0,
+        "GradientBoosting": 0.0,
+        "ANN_MLP": 0.326842
+      },
+      "winner_R2": 0.9485,
+      "winner_MAE": 44.89,
+      "winner_RMSE": 75.04,
+      "reliability_label": "N/A (leakage-prone protocol; do not use)",
+      "runner_up_by_R2": "ANN_MLP",
+      "R2_lead_over_runner_up": 0.016800000000000037
+    },
+    "Yield_Strength_MPa": {
+      "selected_model": "GradientBoosting",
+      "emsi_scores": {
+        "RandomForest": 0.804695,
+        "GradientBoosting": 0.867898,
+        "ANN_MLP": 0.0
+      },
+      "winner_R2": 0.9336,
+      "winner_MAE": 47.46,
+      "winner_RMSE": 66.98,
+      "reliability_label": "N/A (leakage-prone protocol; do not use)",
+      "runner_up_by_R2": "RandomForest",
+      "R2_lead_over_runner_up": 0.0022999999999999687
+    },
+    "Hardness_HB": {
+      "selected_model": "GradientBoosting",
+      "emsi_scores": {
+        "RandomForest": 0.754716,
+        "GradientBoosting": 1.0,
+        "ANN_MLP": 0.0
+      },
+      "winner_R2": 0.9959,
+      "winner_MAE": 23.8,
+      "winner_RMSE": 40.73,
+      "reliability_label": "N/A (leakage-prone protocol; do not use)",
+      "runner_up_by_R2": "RandomForest",
+      "R2_lead_over_runner_up": 0.00039999999999995595
+    },
+    "Fatigue_Strength_MPa": {
+      "selected_model": "RandomForest",
+      "emsi_scores": {
+        "RandomForest": 1.0,
+        "GradientBoosting": 0.0,
+        "ANN_MLP": 0.281701
+      },
+      "winner_R2": 0.9415,
+      "winner_MAE": 25.63,
+      "winner_RMSE": 36.73,
+      "reliability_label": "N/A (leakage-prone protocol; do not use)",
+      "runner_up_by_R2": "ANN_MLP",
+      "R2_lead_over_runner_up": 0.010499999999999954
+    },
+    "Thermal_Conductivity_W_mK": {
+      "selected_model": "RandomForest",
+      "emsi_scores": {
+        "RandomForest": 1.0,
+        "GradientBoosting": 0.078652,
+        "ANN_MLP": 0.394976
+      },
+      "winner_R2": 0.9956,
+      "winner_MAE": 2.74,
+      "winner_RMSE": 5.49,
+      "reliability_label": "N/A (leakage-prone protocol; do not use)",
+      "runner_up_by_R2": "ANN_MLP",
+      "R2_lead_over_runner_up": 0.0009000000000000119
+    }
+  },
+  "mean_R2_across_properties": {
+    "RandomForest": 0.96248,
+    "GradientBoosting": 0.9551400000000001,
+    "ANN_MLP": 0.95536
+  },
+  "best_single_model_by_mean_R2": "RandomForest"
+}

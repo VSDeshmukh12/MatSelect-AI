@@ -1,0 +1,6 @@
+key,scenario,profile,constraints,mode,q_policy,n_ranked,n_excluded,top3,n_close_pairs,n_unstable_pairs
+min_yield_150,Min yield 150 MPa,General Engineering,min_yield=150,renormalise,keep,16,8,High Carbon Steel | Titanium Ti-6Al-4V | Medium Carbon Steel,5,2
+tensile300_density5,Min tensile 300 MPa and max density 5 g/cm3,General Engineering,"min_tensile=300, max_density=5",renormalise,keep,6,18,Carbon Fiber Reinforced Polymer (CFRP) | Aluminum 7075 | Titanium Ti-6Al-4V,2,2
+strict_mode,Strict mode (any unavailable criterion excludes the grade),General Engineering,none,strict,keep,21,3,High Carbon Steel | Titanium Ti-6Al-4V | Carbon Fiber Reinforced Polymer (CFRP),11,7
+questionable_dropped,Questionable (Day 5 'Q') properties dropped,General Engineering,none,renormalise,drop,24,0,High Carbon Steel | Titanium Ti-6Al-4V | Medium Carbon Steel,12,8
+impossible_tensile_2000,Min tensile 2000 MPa (deliberately unattainable),General Engineering,min_tensile=2000,renormalise,keep,0,24,(nothing ranked),0,0

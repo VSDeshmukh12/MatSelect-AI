@@ -1,0 +1,13 @@
+rank,grade,next_grade,next_rank,gap,exact_tie,close,order_kept_share,unstable
+1,Titanium Ti-6Al-4V,Carbon Fiber Reinforced Polymer (CFRP),2,0.006688,False,True,0.842,True
+2,Carbon Fiber Reinforced Polymer (CFRP),High Carbon Steel,3,0.005928,False,True,0.744,True
+6,Aluminum 7075,Stainless Steel 316,7,0.008076,False,True,0.934,False
+7,Stainless Steel 316,Stainless Steel 304,8,0.003684,False,True,0.692,True
+11,Brass,Magnesium AZ31,12,0.009029,False,True,0.994,False
+12,Magnesium AZ31,Aluminum Metal Matrix Composite,13,0.002807,False,True,0.74,True
+13,Aluminum Metal Matrix Composite,Glass Fiber Reinforced Polymer (GFRP),14,0.00307,False,True,0.666,True
+16,Cast Iron,Polyethylene HDPE,17,0.004449,False,True,0.87,True
+17,Polyethylene HDPE,Copper,18,0.006658,False,True,0.962,False
+19,Silicon Carbide (SiC),Polypropylene,20,0.001651,False,True,0.598,True
+21,Nylon 6/6,Polycarbonate,22,0.007693,False,True,1.0,False
+22,Polycarbonate,PTFE (Teflon),23,0.00455,False,True,0.958,False

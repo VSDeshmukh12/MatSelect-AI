@@ -1,0 +1,26 @@
+ENV {"python": "3.13.16", "sklearn": "1.9.1", "numpy": "2.5.3", "pandas": "3.0.5", "joblib": "1.6.0", "dataset_sha256": "44fd3670bbd16e609fdb74febe9cfb23ac5bd891d51b2ea57cb3ee8bb14eda25", "n_rows": 1000, "n_grades": 24, "seeds": [42, 43, 44, 45, 46], "n_folds_grouped": 6}
+[   43.2s] grouped_6fold  RandomForest     Tensile:R2=0.345 Yield:R2=0.234 Hardness:R2=0.698 Fatigue:R2=0.429 Thermal:R2=0.059
+[   80.1s] grouped_6fold  GradientBoosting Tensile:R2=0.453 Yield:R2=0.392 Hardness:R2=0.716 Fatigue:R2=0.544 Thermal:R2=0.057
+[  263.0s] grouped_6fold  ANN_MLP          Tensile:R2=0.395 Yield:R2=0.250 Hardness:R2=0.664 Fatigue:R2=0.443 Thermal:R2=-0.133
+[  263.6s] grouped_6fold  mean_baseline    Tensile:R2=-0.099 Yield:R2=-0.093 Hardness:R2=-0.100 Fatigue:R2=-0.089 Thermal:R2=-0.073
+[  294.0s] grouped_LOGO   RandomForest     Tensile:R2=0.589 Yield:R2=0.363 Hardness:R2=0.692 Fatigue:R2=0.573 Thermal:R2=0.279
+[  325.9s] grouped_LOGO   GradientBoosting Tensile:R2=0.555 Yield:R2=0.509 Hardness:R2=0.756 Fatigue:R2=0.648 Thermal:R2=0.154
+/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (2000) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (2000) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (2000) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (2000) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (2000) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (2000) reached and the optimization hasn't converged yet.
+  warnings.warn(
+[  526.6s] grouped_LOGO   ANN_MLP          Tensile:R2=0.383 Yield:R2=0.183 Hardness:R2=0.605 Fatigue:R2=0.441 Thermal:R2=-0.079
+[  527.0s] grouped_LOGO   mean_baseline    Tensile:R2=-0.091 Yield:R2=-0.091 Hardness:R2=-0.090 Fatigue:R2=-0.091 Thermal:R2=-0.076
+[  561.9s] random_6fold   RandomForest     Tensile:R2=0.941 Yield:R2=0.920 Hardness:R2=0.995 Fatigue:R2=0.934 Thermal:R2=0.994
+[  597.3s] random_6fold   GradientBoosting Tensile:R2=0.933 Yield:R2=0.919 Hardness:R2=0.995 Fatigue:R2=0.927 Thermal:R2=0.992
+[  783.2s] random_6fold   ANN_MLP          Tensile:R2=0.928 Yield:R2=0.911 Hardness:R2=0.994 Fatigue:R2=0.920 Thermal:R2=0.992
+[  783.7s] random_6fold   mean_baseline    Tensile:R2=-0.002 Yield:R2=-0.003 Hardness:R2=-0.003 Fatigue:R2=-0.002 Thermal:R2=-0.002
+DONE in 783.8s; wrote outputs/grouped_validation

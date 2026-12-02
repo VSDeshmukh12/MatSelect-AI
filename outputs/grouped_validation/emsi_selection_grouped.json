@@ -1,0 +1,98 @@
+{
+  "protocol": "grouped_6fold",
+  "protocol_label": "Grade-wise validation, 6-fold (unseen grades; primary)",
+  "metric_weights": {
+    "R2": 0.5,
+    "MAE": 0.25,
+    "RMSE": 0.25
+  },
+  "synthetic_data_notice": "Metrics come from synthetic data; this is not external or real-world validation.",
+  "properties": {
+    "Tensile_Strength_MPa": {
+      "selected_model": "GradientBoosting",
+      "emsi_scores": {
+        "RandomForest": 0.081959,
+        "GradientBoosting": 1.0,
+        "ANN_MLP": 0.340103
+      },
+      "winner_R2": 0.45259192535488024,
+      "winner_MAE": 168.28467623734062,
+      "winner_RMSE": 238.01557964164394,
+      "reliability_label": "WEAK",
+      "runner_up_by_R2": "ANN_MLP",
+      "R2_lead_over_runner_up": 0.057446774490052754,
+      "winner_R2_SD_over_repeats": 0.03954203381000044,
+      "tie_within_1SD": false
+    },
+    "Yield_Strength_MPa": {
+      "selected_model": "GradientBoosting",
+      "emsi_scores": {
+        "RandomForest": 0.0,
+        "GradientBoosting": 1.0,
+        "ANN_MLP": 0.161825
+      },
+      "winner_R2": 0.3916617271567408,
+      "winner_MAE": 142.74881056991214,
+      "winner_RMSE": 190.9711410243831,
+      "reliability_label": "WEAK",
+      "runner_up_by_R2": "ANN_MLP",
+      "R2_lead_over_runner_up": 0.1416897048267704,
+      "winner_R2_SD_over_repeats": 0.08829696044072659,
+      "tie_within_1SD": false
+    },
+    "Hardness_HB": {
+      "selected_model": "GradientBoosting",
+      "emsi_scores": {
+        "RandomForest": 0.739551,
+        "GradientBoosting": 0.9886,
+        "ANN_MLP": 0.0
+      },
+      "winner_R2": 0.7160340411073812,
+      "winner_MAE": 137.68956258461913,
+      "winner_RMSE": 314.4054296528214,
+      "reliability_label": "MODEST",
+      "runner_up_by_R2": "RandomForest",
+      "R2_lead_over_runner_up": 0.01827051857169326,
+      "winner_R2_SD_over_repeats": 0.08928593955566615,
+      "tie_within_1SD": true
+    },
+    "Fatigue_Strength_MPa": {
+      "selected_model": "GradientBoosting",
+      "emsi_scores": {
+        "RandomForest": 0.112841,
+        "GradientBoosting": 1.0,
+        "ANN_MLP": 0.089752
+      },
+      "winner_R2": 0.5442144013986251,
+      "winner_MAE": 70.22786284549699,
+      "winner_RMSE": 100.58203011622496,
+      "reliability_label": "MODEST",
+      "runner_up_by_R2": "ANN_MLP",
+      "R2_lead_over_runner_up": 0.1011800879090608,
+      "winner_R2_SD_over_repeats": 0.04268057927898347,
+      "tie_within_1SD": false
+    },
+    "Thermal_Conductivity_W_mK": {
+      "selected_model": "RandomForest",
+      "emsi_scores": {
+        "RandomForest": 1.0,
+        "GradientBoosting": 0.94662,
+        "ANN_MLP": 0.0
+      },
+      "winner_R2": 0.05877947999304252,
+      "winner_MAE": 39.545983800958,
+      "winner_RMSE": 78.32875893103918,
+      "reliability_label": "VERY WEAK",
+      "runner_up_by_R2": "GradientBoosting",
+      "R2_lead_over_runner_up": 0.001743651027061692,
+      "winner_R2_SD_over_repeats": 0.08302134763594443,
+      "tie_within_1SD": true
+    }
+  },
+  "mean_R2_across_properties": {
+    "RandomForest": 0.3529799152562435,
+    "GradientBoosting": 0.43230758479672166,
+    "ANN_MLP": 0.32382106748199535
+  },
+  "best_single_model_by_mean_R2": "GradientBoosting"
+}

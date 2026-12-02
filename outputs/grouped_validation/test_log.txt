@@ -1,0 +1,7 @@
+PASS test_feature_list_matches_original
+PASS test_no_grade_overlap_every_fold_and_seed
+PASS test_overlap_guard_raises
+PASS test_scaler_and_encoders_fit_on_train_only
+PASS test_unseen_category_is_not_learned
+PASS test_heldout_rows_cannot_influence_fit
+PASS test_original_files_untouched

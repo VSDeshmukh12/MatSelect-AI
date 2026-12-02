@@ -1,0 +1,25 @@
+Material_Name,General Engineering,Automotive,Aerospace,Biomedical,Marine,Manufacturing
+High Carbon Steel,1,6,3,3,3,1
+Titanium Ti-6Al-4V,2,2,2,1,1,22
+Carbon Fiber Reinforced Polymer (CFRP),3,1,1,2,2,23
+Aluminum 7075,5,3,6,6,9,3
+Medium Carbon Steel,4,14,5,4,4,2
+Stainless Steel 316,7,20,7,7,7,6
+Glass Fiber Reinforced Polymer (GFRP),9,4,9,14,11,11
+Low Carbon Steel,6,17,12,9,10,4
+Stainless Steel 304,8,21,8,8,8,5
+Magnesium AZ31,12,5,15,12,15,10
+Nickel Alloy Inconel 625,10,22,4,5,5,24
+Aluminum Metal Matrix Composite,11,8,11,13,12,17
+Aluminum 6061,14,7,16,15,16,8
+Zirconia Ceramic (ZrO2),13,18,10,10,6,21
+Brass,15,23,14,11,14,9
+Cast Iron,16,19,18,16,17,7
+Silicon Carbide (SiC),17,12,13,19,13,20
+Polyethylene HDPE,18,9,19,17,19,12
+Polypropylene,19,10,21,20,20,13
+Nylon 6/6,20,11,20,21,21,14
+Alumina Ceramic (Al2O3),21,16,17,24,18,19
+Polycarbonate,23,13,22,22,23,15
+Copper,22,24,23,18,22,16
+PTFE (Teflon),24,15,24,23,24,18

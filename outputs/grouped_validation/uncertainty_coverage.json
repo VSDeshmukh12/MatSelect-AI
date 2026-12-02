@@ -1,0 +1,65 @@
+{
+  "nominal_coverage": 0.9,
+  "interval": "5th-95th percentile across RF trees",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "n_folds": 6,
+  "random_6fold": {
+    "Tensile_Strength_MPa": {
+      "coverage_mean": 0.7953333333333333,
+      "coverage_std": 0.0018856180831641283,
+      "mean_interval_width": 158.78555944319862
+    },
+    "Yield_Strength_MPa": {
+      "coverage_mean": 0.798,
+      "coverage_std": 0.008041558721209886,
+      "mean_interval_width": 148.0804525771113
+    },
+    "Hardness_HB": {
+      "coverage_mean": 0.81,
+      "coverage_std": 0.006480740698407815,
+      "mean_interval_width": 79.33590889296376
+    },
+    "Fatigue_Strength_MPa": {
+      "coverage_mean": 0.802,
+      "coverage_std": 0.006976149845485456,
+      "mean_interval_width": 81.55931871628698
+    },
+    "Thermal_Conductivity_W_mK": {
+      "coverage_mean": 0.8039999999999999,
+      "coverage_std": 0.0037416573867739447,
+      "mean_interval_width": 8.877988724245592
+    }
+  },
+  "grouped_6fold": {
+    "Tensile_Strength_MPa": {
+      "coverage_mean": 0.4346666666666667,
+      "coverage_std": 0.02875567576825293,
+      "mean_interval_width": 295.28005044875107
+    },
+    "Yield_Strength_MPa": {
+      "coverage_mean": 0.4666666666666666,
+      "coverage_std": 0.0357988205888903,
+      "mean_interval_width": 240.07693217297057
+    },
+    "Hardness_HB": {
+      "coverage_mean": 0.4643333333333333,
+      "coverage_std": 0.053099487337973005,
+      "mean_interval_width": 230.87163304641618
+    },
+    "Fatigue_Strength_MPa": {
+      "coverage_mean": 0.43733333333333335,
+      "coverage_std": 0.05107075701634177,
+      "mean_interval_width": 131.48415648373887
+    },
+    "Thermal_Conductivity_W_mK": {
+      "coverage_mean": 0.37033333333333335,
+      "coverage_std": 0.04079487985301857,
+      "mean_interval_width": 40.25276314895882
+    }
+  },
+  "note": "Measurement only (synthetic data). The interval is NOT calibrated or conformal."
+}

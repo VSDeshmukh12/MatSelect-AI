@@ -1,0 +1,803 @@
+{
+  "sha256": "44fd3670bbd16e609fdb74febe9cfb23ac5bd891d51b2ea57cb3ee8bb14eda25",
+  "shape": [
+    1000,
+    18
+  ],
+  "nulls": 0,
+  "dup_ids": 0,
+  "dup_rows_ignoring_id": 0,
+  "whitespace_names": 0,
+  "id_sequential": true,
+  "id_order_is_grade_shuffled": true,
+  "grade_category_consistent": true,
+  "grade_application_unique_counts": {
+    "Alumina Ceramic (Al2O3)": 3,
+    "Aluminum 6061": 3,
+    "Aluminum 7075": 2,
+    "Aluminum Metal Matrix Composite": 3,
+    "Brass": 3,
+    "Carbon Fiber Reinforced Polymer (CFRP)": 3,
+    "Cast Iron": 3,
+    "Copper": 3,
+    "Glass Fiber Reinforced Polymer (GFRP)": 3,
+    "High Carbon Steel": 3,
+    "Low Carbon Steel": 3,
+    "Magnesium AZ31": 3,
+    "Medium Carbon Steel": 4,
+    "Nickel Alloy Inconel 625": 3,
+    "Nylon 6/6": 3,
+    "PTFE (Teflon)": 3,
+    "Polycarbonate": 3,
+    "Polyethylene HDPE": 3,
+    "Polypropylene": 3,
+    "Silicon Carbide (SiC)": 3,
+    "Stainless Steel 304": 3,
+    "Stainless Steel 316": 3,
+    "Titanium Ti-6Al-4V": 3,
+    "Zirconia Ceramic (ZrO2)": 3
+  },
+  "grade_corrosion_unique": {
+    "Alumina Ceramic (Al2O3)": 1,
+    "Aluminum 6061": 1,
+    "Aluminum 7075": 1,
+    "Aluminum Metal Matrix Composite": 1,
+    "Brass": 1,
+    "Carbon Fiber Reinforced Polymer (CFRP)": 1,
+    "Cast Iron": 1,
+    "Copper": 1,
+    "Glass Fiber Reinforced Polymer (GFRP)": 1,
+    "High Carbon Steel": 1,
+    "Low Carbon Steel": 1,
+    "Magnesium AZ31": 1,
+    "Medium Carbon Steel": 1,
+    "Nickel Alloy Inconel 625": 1,
+    "Nylon 6/6": 1,
+    "PTFE (Teflon)": 1,
+    "Polycarbonate": 1,
+    "Polyethylene HDPE": 1,
+    "Polypropylene": 1,
+    "Silicon Carbide (SiC)": 1,
+    "Stainless Steel 304": 1,
+    "Stainless Steel 316": 1,
+    "Titanium Ti-6Al-4V": 1,
+    "Zirconia Ceramic (ZrO2)": 1
+  },
+  "grade_recyclability_unique": {
+    "Alumina Ceramic (Al2O3)": 1,
+    "Aluminum 6061": 1,
+    "Aluminum 7075": 1,
+    "Aluminum Metal Matrix Composite": 1,
+    "Brass": 1,
+    "Carbon Fiber Reinforced Polymer (CFRP)": 1,
+    "Cast Iron": 1,
+    "Copper": 1,
+    "Glass Fiber Reinforced Polymer (GFRP)": 1,
+    "High Carbon Steel": 1,
+    "Low Carbon Steel": 1,
+    "Magnesium AZ31": 1,
+    "Medium Carbon Steel": 1,
+    "Nickel Alloy Inconel 625": 1,
+    "Nylon 6/6": 1,
+    "PTFE (Teflon)": 1,
+    "Polycarbonate": 1,
+    "Polyethylene HDPE": 1,
+    "Polypropylene": 1,
+    "Silicon Carbide (SiC)": 1,
+    "Stainless Steel 304": 1,
+    "Stainless Steel 316": 1,
+    "Titanium Ti-6Al-4V": 1,
+    "Zirconia Ceramic (ZrO2)": 1
+  },
+  "eta_squared_by_grade": {
+    "Density_g_cm3": 0.9997444988551475,
+    "Tensile_Strength_MPa": 0.9614885378891895,
+    "Yield_Strength_MPa": 0.9495832638898107,
+    "Elastic_Modulus_GPa": 0.9936832082910797,
+    "Hardness_HB": 0.9965625393702812,
+    "Fatigue_Strength_MPa": 0.959002396920804,
+    "Thermal_Conductivity_W_mK": 0.995414697738568,
+    "Melting_Point_C": 0.9991950094763101,
+    "Max_Service_Temp_C": 0.9966299569932042,
+    "Cost_USD_per_kg": 0.9541610396946605,
+    "Machinability_Index_1to10": 0.9437710499970979,
+    "Sustainability_Score_0to100": 0.7918161596237264
+  },
+  "median_within_grade_CV": {
+    "Density_g_cm3": 0.006132253284170754,
+    "Tensile_Strength_MPa": 0.11133034094458896,
+    "Yield_Strength_MPa": 0.13527801259933467,
+    "Elastic_Modulus_GPa": 0.029873214956643364,
+    "Hardness_HB": 0.09196817044624264,
+    "Fatigue_Strength_MPa": 0.12594905133135245,
+    "Thermal_Conductivity_W_mK": 0.06613724597017126,
+    "Melting_Point_C": 0.014311377819828539,
+    "Max_Service_Temp_C": 0.07174752785007987,
+    "Cost_USD_per_kg": 0.15378950806124408,
+    "Machinability_Index_1to10": 0.11798956272994046,
+    "Sustainability_Score_0to100": 0.13699857680282507
+  },
+  "within_grade_residual_corr_abs_mean": 0.03246844278592134,
+  "within_grade_residual_corr_target_vs_target": {
+    "Tensile_Strength_MPa": {
+      "Tensile_Strength_MPa": 1.0,
+      "Yield_Strength_MPa": 0.27,
+      "Hardness_HB": -0.01,
+      "Fatigue_Strength_MPa": -0.04,
+      "Thermal_Conductivity_W_mK": -0.04
+    },
+    "Yield_Strength_MPa": {
+      "Tensile_Strength_MPa": 0.27,
+      "Yield_Strength_MPa": 1.0,
+      "Hardness_HB": 0.02,
+      "Fatigue_Strength_MPa": 0.0,
+      "Thermal_Conductivity_W_mK": -0.01
+    },
+    "Hardness_HB": {
+      "Tensile_Strength_MPa": -0.01,
+      "Yield_Strength_MPa": 0.02,
+      "Hardness_HB": 1.0,
+      "Fatigue_Strength_MPa": 0.02,
+      "Thermal_Conductivity_W_mK": 0.11
+    },
+    "Fatigue_Strength_MPa": {
+      "Tensile_Strength_MPa": -0.04,
+      "Yield_Strength_MPa": 0.0,
+      "Hardness_HB": 0.02,
+      "Fatigue_Strength_MPa": 1.0,
+      "Thermal_Conductivity_W_mK": 0.05
+    },
+    "Thermal_Conductivity_W_mK": {
+      "Tensile_Strength_MPa": -0.04,
+      "Yield_Strength_MPa": -0.01,
+      "Hardness_HB": 0.11,
+      "Fatigue_Strength_MPa": 0.05,
+      "Thermal_Conductivity_W_mK": 1.0
+    }
+  },
+  "within_grade_residual_corr_feature_vs_target_max_abs": 0.13878361752236346,
+  "violations": {
+    "yield > tensile": 0,
+    "fatigue > tensile": 0,
+    "fatigue > yield": 49,
+    "service temp > melting point": 0,
+    "service temp > 0.9*melting": 1,
+    "non-positive numeric": 0
+  },
+  "violations_by_grade_nonzero": {
+    "y_gt_t": {
+      "Brass": 0,
+      "Cast Iron": 0,
+      "Copper": 0,
+      "High Carbon Steel": 0,
+      "Low Carbon Steel": 0,
+      "Medium Carbon Steel": 0,
+      "Stainless Steel 304": 0,
+      "Stainless Steel 316": 0
+    },
+    "f_gt_y": {
+      "Brass": 2,
+      "Cast Iron": 2,
+      "Copper": 3,
+      "High Carbon Steel": 2,
+      "Low Carbon Steel": 1,
+      "Medium Carbon Steel": 5,
+      "Stainless Steel 304": 16,
+      "Stainless Steel 316": 18
+    },
+    "st_gt_mp": {
+      "Brass": 0,
+      "Cast Iron": 0,
+      "Copper": 0,
+      "High Carbon Steel": 0,
+      "Low Carbon Steel": 0,
+      "Medium Carbon Steel": 0,
+      "Stainless Steel 304": 0,
+      "Stainless Steel 316": 0
+    }
+  },
+  "grade_means_vs_approx_reference": [
+    {
+      "grade": "Aluminum 6061",
+      "rho": 2.7,
+      "rho_ref~": 2.7,
+      "E": 68.9,
+      "E_ref~": 69,
+      "k": 163.06,
+      "k_ref~": 167,
+      "Tm": 619,
+      "Tm_ref~": 650,
+      "UTS": 242,
+      "YS": 177,
+      "HB": 77,
+      "FS": 85,
+      "Tmax": 174,
+      "cost": 2.8
+    },
+    {
+      "grade": "Aluminum 7075",
+      "rho": 2.81,
+      "rho_ref~": 2.81,
+      "E": 70.8,
+      "E_ref~": 72,
+      "k": 127.61,
+      "k_ref~": 130,
+      "Tm": 552,
+      "Tm_ref~": 635,
+      "UTS": 494,
+      "YS": 423,
+      "HB": 139,
+      "FS": 174,
+      "Tmax": 140,
+      "cost": 4.5
+    },
+    {
+      "grade": "Copper",
+      "rho": 8.93,
+      "rho_ref~": 8.96,
+      "E": 120.1,
+      "E_ref~": 120,
+      "k": 395.1,
+      "k_ref~": 400,
+      "Tm": 1082,
+      "Tm_ref~": 1085,
+      "UTS": 305,
+      "YS": 180,
+      "HB": 71,
+      "FS": 107,
+      "Tmax": 191,
+      "cost": 7.73
+    },
+    {
+      "grade": "Brass",
+      "rho": 8.59,
+      "rho_ref~": 8.5,
+      "E": 99.8,
+      "E_ref~": 100,
+      "k": 114.84,
+      "k_ref~": 110,
+      "Tm": 920,
+      "Tm_ref~": 930,
+      "UTS": 443,
+      "YS": 261,
+      "HB": 105,
+      "FS": 139,
+      "Tmax": 203,
+      "cost": 5.95
+    },
+    {
+      "grade": "Stainless Steel 304",
+      "rho": 7.96,
+      "rho_ref~": 8.0,
+      "E": 195.9,
+      "E_ref~": 193,
+      "k": 15.9,
+      "k_ref~": 16,
+      "Tm": 1420,
+      "Tm_ref~": 1450,
+      "UTS": 600,
+      "YS": 285,
+      "HB": 181,
+      "FS": 276,
+      "Tmax": 856,
+      "cost": 3.29
+    },
+    {
+      "grade": "Stainless Steel 316",
+      "rho": 8.03,
+      "rho_ref~": 8.0,
+      "E": 195.1,
+      "E_ref~": 193,
+      "k": 14.35,
+      "k_ref~": 16,
+      "Tm": 1386,
+      "Tm_ref~": 1400,
+      "UTS": 603,
+      "YS": 288,
+      "HB": 180,
+      "FS": 280,
+      "Tmax": 846,
+      "cost": 3.95
+    },
+    {
+      "grade": "Low Carbon Steel",
+      "rho": 7.83,
+      "rho_ref~": 7.85,
+      "E": 200.2,
+      "E_ref~": 205,
+      "k": 50.41,
+      "k_ref~": 50,
+      "Tm": 1474,
+      "Tm_ref~": 1500,
+      "UTS": 456,
+      "YS": 331,
+      "HB": 150,
+      "FS": 226,
+      "Tmax": 402,
+      "cost": 0.88
+    },
+    {
+      "grade": "Medium Carbon Steel",
+      "rho": 7.83,
+      "rho_ref~": 7.85,
+      "E": 204.8,
+      "E_ref~": 205,
+      "k": 44.42,
+      "k_ref~": 48,
+      "Tm": 1462,
+      "Tm_ref~": 1480,
+      "UTS": 712,
+      "YS": 471,
+      "HB": 218,
+      "FS": 347,
+      "Tmax": 448,
+      "cost": 1.04
+    },
+    {
+      "grade": "High Carbon Steel",
+      "rho": 7.81,
+      "rho_ref~": 7.85,
+      "E": 207.5,
+      "E_ref~": 205,
+      "k": 40.5,
+      "k_ref~": 46,
+      "Tm": 1440,
+      "Tm_ref~": 1450,
+      "UTS": 903,
+      "YS": 671,
+      "HB": 277,
+      "FS": 446,
+      "Tmax": 444,
+      "cost": 1.22
+    },
+    {
+      "grade": "Cast Iron",
+      "rho": 7.14,
+      "rho_ref~": 7.2,
+      "E": 123.6,
+      "E_ref~": 110,
+      "k": 47.9,
+      "k_ref~": 50,
+      "Tm": 1226,
+      "Tm_ref~": 1200,
+      "UTS": 297,
+      "YS": 199,
+      "HB": 202,
+      "FS": 110,
+      "Tmax": 349,
+      "cost": 0.64
+    },
+    {
+      "grade": "Titanium Ti-6Al-4V",
+      "rho": 4.45,
+      "rho_ref~": 4.43,
+      "E": 114.6,
+      "E_ref~": 114,
+      "k": 6.96,
+      "k_ref~": 6.7,
+      "Tm": 1627,
+      "Tm_ref~": 1650,
+      "UTS": 999,
+      "YS": 890,
+      "HB": 366,
+      "FS": 476,
+      "Tmax": 400,
+      "cost": 32.6
+    },
+    {
+      "grade": "Magnesium AZ31",
+      "rho": 1.76,
+      "rho_ref~": 1.77,
+      "E": 45.0,
+      "E_ref~": 45,
+      "k": 97.27,
+      "k_ref~": 96,
+      "Tm": 618,
+      "Tm_ref~": 630,
+      "UTS": 243,
+      "YS": 171,
+      "HB": 58,
+      "FS": 96,
+      "Tmax": 122,
+      "cost": 6.09
+    },
+    {
+      "grade": "Nickel Alloy Inconel 625",
+      "rho": 8.44,
+      "rho_ref~": 8.44,
+      "E": 204.5,
+      "E_ref~": 205,
+      "k": 9.97,
+      "k_ref~": 9.8,
+      "Tm": 1325,
+      "Tm_ref~": 1350,
+      "UTS": 916,
+      "YS": 497,
+      "HB": 242,
+      "FS": 399,
+      "Tmax": 1042,
+      "cost": 45.99
+    },
+    {
+      "grade": "Alumina Ceramic (Al2O3)",
+      "rho": 3.92,
+      "rho_ref~": 3.9,
+      "E": 343.1,
+      "E_ref~": 380,
+      "k": 30.41,
+      "k_ref~": 30,
+      "Tm": 2029,
+      "Tm_ref~": 2050,
+      "UTS": 269,
+      "YS": 232,
+      "HB": 1563,
+      "FS": 131,
+      "Tmax": 1606,
+      "cost": 14.56
+    },
+    {
+      "grade": "Zirconia Ceramic (ZrO2)",
+      "rho": 5.86,
+      "rho_ref~": 5.7,
+      "E": 204.8,
+      "E_ref~": 205,
+      "k": 2.5,
+      "k_ref~": 2.5,
+      "Tm": 2710,
+      "Tm_ref~": 2700,
+      "UTS": 502,
+      "YS": 450,
+      "HB": 1212,
+      "FS": 296,
+      "Tmax": 2153,
+      "cost": 23.78
+    },
+    {
+      "grade": "Silicon Carbide (SiC)",
+      "rho": 3.16,
+      "rho_ref~": 3.2,
+      "E": 420.3,
+      "E_ref~": 410,
+      "k": 147.37,
+      "k_ref~": 120,
+      "Tm": 2754,
+      "Tm_ref~": 2700,
+      "UTS": 369,
+      "YS": 338,
+      "HB": 2622,
+      "FS": 183,
+      "Tmax": 1752,
+      "cost": 19.15
+    },
+    {
+      "grade": "Polyethylene HDPE",
+      "rho": 0.95,
+      "rho_ref~": 0.95,
+      "E": 1.1,
+      "E_ref~": 0.9,
+      "k": 0.46,
+      "k_ref~": 0.45,
+      "Tm": 130,
+      "Tm_ref~": 130,
+      "UTS": 29,
+      "YS": 24,
+      "HB": 62,
+      "FS": 12,
+      "Tmax": 85,
+      "cost": 1.48
+    },
+    {
+      "grade": "Polypropylene",
+      "rho": 0.91,
+      "rho_ref~": 0.9,
+      "E": 1.4,
+      "E_ref~": 1.5,
+      "k": 0.17,
+      "k_ref~": 0.2,
+      "Tm": 165,
+      "Tm_ref~": 165,
+      "UTS": 34,
+      "YS": 29,
+      "HB": 72,
+      "FS": 14,
+      "Tmax": 103,
+      "cost": 1.64
+    },
+    {
+      "grade": "Polycarbonate",
+      "rho": 1.21,
+      "rho_ref~": 1.2,
+      "E": 2.2,
+      "E_ref~": 2.4,
+      "k": 0.21,
+      "k_ref~": 0.2,
+      "Tm": 151,
+      "Tm_ref~": 230,
+      "UTS": 67,
+      "YS": 60,
+      "HB": 77,
+      "FS": 27,
+      "Tmax": 125,
+      "cost": 4.55
+    },
+    {
+      "grade": "Nylon 6/6",
+      "rho": 1.14,
+      "rho_ref~": 1.14,
+      "E": 2.9,
+      "E_ref~": 2.8,
+      "k": 0.27,
+      "k_ref~": 0.25,
+      "Tm": 260,
+      "Tm_ref~": 265,
+      "UTS": 81,
+      "YS": 71,
+      "HB": 87,
+      "FS": 32,
+      "Tmax": 134,
+      "cost": 3.88
+    },
+    {
+      "grade": "PTFE (Teflon)",
+      "rho": 2.17,
+      "rho_ref~": 2.2,
+      "E": 0.5,
+      "E_ref~": 0.5,
+      "k": 0.25,
+      "k_ref~": 0.25,
+      "Tm": 327,
+      "Tm_ref~": 327,
+      "UTS": 27,
+      "YS": 17,
+      "HB": 58,
+      "FS": 8,
+      "Tmax": 267,
+      "cost": 11.25
+    },
+    {
+      "grade": "Carbon Fiber Reinforced Polymer (CFRP)",
+      "rho": 1.6,
+      "rho_ref~": 1.6,
+      "E": 106.7,
+      "E_ref~": 100,
+      "k": 8.11,
+      "k_ref~": 5,
+      "Tm": 347,
+      "Tm_ref~": null,
+      "UTS": 1131,
+      "YS": 844,
+      "HB": 92,
+      "FS": 427,
+      "Tmax": 190,
+      "cost": 42.46
+    },
+    {
+      "grade": "Glass Fiber Reinforced Polymer (GFRP)",
+      "rho": 1.86,
+      "rho_ref~": 1.9,
+      "E": 33.2,
+      "E_ref~": 30,
+      "k": 0.41,
+      "k_ref~": 0.4,
+      "Tm": 297,
+      "Tm_ref~": null,
+      "UTS": 494,
+      "YS": 392,
+      "HB": 88,
+      "FS": 152,
+      "Tmax": 149,
+      "cost": 6.74
+    },
+    {
+      "grade": "Aluminum Metal Matrix Composite",
+      "rho": 2.83,
+      "rho_ref~": 2.8,
+      "E": 102.0,
+      "E_ref~": 100,
+      "k": 138.9,
+      "k_ref~": 150,
+      "Tm": 590,
+      "Tm_ref~": 600,
+      "UTS": 455,
+      "YS": 372,
+      "HB": 132,
+      "FS": 186,
+      "Tmax": 245,
+      "cost": 13.8
+    }
+  ],
+  "factor_1p5_deviations_from_approx_reference": [
+    "Polycarbonate: melting 151 vs ~230",
+    "Carbon Fiber Reinforced Polymer (CFRP): thermal cond 8.11 vs ~5"
+  ],
+  "hardness_HB_by_grade": {
+    "Alumina Ceramic (Al2O3)": {
+      "mean": 1563.0,
+      "min": 1429.0,
+      "max": 1695.0
+    },
+    "Aluminum 6061": {
+      "mean": 77.0,
+      "min": 61.0,
+      "max": 103.0
+    },
+    "Aluminum 7075": {
+      "mean": 139.0,
+      "min": 121.0,
+      "max": 159.0
+    },
+    "Aluminum Metal Matrix Composite": {
+      "mean": 132.0,
+      "min": 111.0,
+      "max": 158.0
+    },
+    "Brass": {
+      "mean": 105.0,
+      "min": 56.0,
+      "max": 148.0
+    },
+    "Carbon Fiber Reinforced Polymer (CFRP)": {
+      "mean": 92.0,
+      "min": 85.0,
+      "max": 100.0
+    },
+    "Cast Iron": {
+      "mean": 202.0,
+      "min": 154.0,
+      "max": 256.0
+    },
+    "Copper": {
+      "mean": 71.0,
+      "min": 41.0,
+      "max": 99.0
+    },
+    "Glass Fiber Reinforced Polymer (GFRP)": {
+      "mean": 88.0,
+      "min": 80.0,
+      "max": 94.0
+    },
+    "High Carbon Steel": {
+      "mean": 277.0,
+      "min": 221.0,
+      "max": 347.0
+    },
+    "Low Carbon Steel": {
+      "mean": 150.0,
+      "min": 112.0,
+      "max": 178.0
+    },
+    "Magnesium AZ31": {
+      "mean": 58.0,
+      "min": 45.0,
+      "max": 73.0
+    },
+    "Medium Carbon Steel": {
+      "mean": 218.0,
+      "min": 184.0,
+      "max": 250.0
+    },
+    "Nickel Alloy Inconel 625": {
+      "mean": 242.0,
+      "min": 204.0,
+      "max": 279.0
+    },
+    "Nylon 6/6": {
+      "mean": 87.0,
+      "min": 76.0,
+      "max": 100.0
+    },
+    "PTFE (Teflon)": {
+      "mean": 58.0,
+      "min": 52.0,
+      "max": 65.0
+    },
+    "Polycarbonate": {
+      "mean": 77.0,
+      "min": 70.0,
+      "max": 85.0
+    },
+    "Polyethylene HDPE": {
+      "mean": 62.0,
+      "min": 55.0,
+      "max": 70.0
+    },
+    "Polypropylene": {
+      "mean": 72.0,
+      "min": 65.0,
+      "max": 79.0
+    },
+    "Silicon Carbide (SiC)": {
+      "mean": 2622.0,
+      "min": 2411.0,
+      "max": 2797.0
+    },
+    "Stainless Steel 304": {
+      "mean": 181.0,
+      "min": 152.0,
+      "max": 216.0
+    },
+    "Stainless Steel 316": {
+      "mean": 180.0,
+      "min": 150.0,
+      "max": 220.0
+    },
+    "Titanium Ti-6Al-4V": {
+      "mean": 366.0,
+      "min": 332.0,
+      "max": 399.0
+    },
+    "Zirconia Ceramic (ZrO2)": {
+      "mean": 1212.0,
+      "min": 1104.0,
+      "max": 1299.0
+    }
+  },
+  "rows_hardness_gt_700": 130,
+  "ratio_by_category": {
+    "ys_ts_mean": {
+      "Alloy": 0.61,
+      "Ceramic": 0.89,
+      "Composite": 0.79,
+      "Ferrous Metal": 0.71,
+      "Non-Ferrous Metal": 0.73,
+      "Polymer": 0.83
+    },
+    "ys_ts_min": {
+      "Alloy": 0.28,
+      "Ceramic": 0.68,
+      "Composite": 0.49,
+      "Ferrous Metal": 0.29,
+      "Non-Ferrous Metal": 0.24,
+      "Polymer": 0.37
+    },
+    "ys_ts_max": {
+      "Alloy": 1.0,
+      "Ceramic": 1.0,
+      "Composite": 1.0,
+      "Ferrous Metal": 1.0,
+      "Non-Ferrous Metal": 0.99,
+      "Polymer": 1.0
+    },
+    "fs_ts_mean": {
+      "Alloy": 0.43,
+      "Ceramic": 0.53,
+      "Composite": 0.37,
+      "Ferrous Metal": 0.47,
+      "Non-Ferrous Metal": 0.37,
+      "Polymer": 0.39
+    },
+    "fs_ts_min": {
+      "Alloy": 0.2,
+      "Ceramic": 0.35,
+      "Composite": 0.19,
+      "Ferrous Metal": 0.2,
+      "Non-Ferrous Metal": 0.23,
+      "Polymer": 0.15
+    },
+    "fs_ts_max": {
+      "Alloy": 0.6,
+      "Ceramic": 0.73,
+      "Composite": 0.77,
+      "Ferrous Metal": 0.7,
+      "Non-Ferrous Metal": 0.66,
+      "Polymer": 0.6
+    }
+  },
+  "within_grade_residual_shape": {
+    "Tensile_Strength_MPa": {
+      "skew": -0.15451968636505023,
+      "excess_kurtosis": -0.8257399975770232,
+      "ks_vs_normal_p": 0.038211298013855255
+    },
+    "Density_g_cm3": {
+      "skew": -0.005122521348543779,
+      "excess_kurtosis": -1.0874428099771496,
+      "ks_vs_normal_p": 0.0008024330252527015
+    },
+    "Thermal_Conductivity_W_mK": {
+      "skew": 0.052520987036944314,
+      "excess_kurtosis": -1.0657544585181487,
+      "ks_vs_normal_p": 0.0018770158807957385
+    }
+  }
+}

@@ -1,0 +1,13 @@
+rank,grade,next_grade,next_rank,gap,exact_tie,close,order_kept_share,unstable
+3,Aluminum 7075,Low Carbon Steel,4,0.008558,False,True,1.0,False
+5,Stainless Steel 304,Stainless Steel 316,6,0.003649,False,True,0.956,False
+6,Stainless Steel 316,Cast Iron,7,0.002412,False,True,0.842,True
+7,Cast Iron,Aluminum 6061,8,0.004458,False,True,0.996,False
+9,Brass,Magnesium AZ31,10,0.00325,False,True,0.968,False
+10,Magnesium AZ31,Glass Fiber Reinforced Polymer (GFRP),11,0.004167,False,True,0.934,False
+11,Glass Fiber Reinforced Polymer (GFRP),Polyethylene HDPE,12,0.008511,False,True,0.996,False
+12,Polyethylene HDPE,Polypropylene,13,0.002644,False,True,1.0,False
+13,Polypropylene,Nylon 6/6,14,0.007587,False,True,1.0,False
+14,Nylon 6/6,Polycarbonate,15,0.007673,False,True,1.0,False
+15,Polycarbonate,Copper,16,0.00457,False,True,0.986,False
+17,Aluminum Metal Matrix Composite,PTFE (Teflon),18,0.006662,False,True,0.844,True

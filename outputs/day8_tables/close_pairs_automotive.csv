@@ -1,0 +1,13 @@
+rank,grade,next_grade,next_rank,gap,exact_tie,close,order_kept_share,unstable
+4,Glass Fiber Reinforced Polymer (GFRP),Magnesium AZ31,5,0.007817,False,True,0.97,False
+6,High Carbon Steel,Aluminum 6061,7,0.006465,False,True,0.94,False
+9,Polyethylene HDPE,Polypropylene,10,0.001107,False,True,0.81,True
+10,Polypropylene,Nylon 6/6,11,0.00065,False,True,0.63,True
+11,Nylon 6/6,Silicon Carbide (SiC),12,0.00159,False,True,0.766,True
+12,Silicon Carbide (SiC),Polycarbonate,13,0.00364,False,True,0.922,False
+13,Polycarbonate,Medium Carbon Steel,14,0.007895,False,True,0.98,False
+15,PTFE (Teflon),Alumina Ceramic (Al2O3),16,0.001606,False,True,0.738,True
+18,Zirconia Ceramic (ZrO2),Cast Iron,19,0.001841,False,True,0.626,True
+19,Cast Iron,Stainless Steel 316,20,0.000247,False,True,0.6,True
+20,Stainless Steel 316,Stainless Steel 304,21,0.000216,False,True,0.546,True
+21,Stainless Steel 304,Nickel Alloy Inconel 625,22,0.001144,False,True,0.614,True

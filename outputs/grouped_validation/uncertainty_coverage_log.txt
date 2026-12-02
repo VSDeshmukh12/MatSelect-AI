@@ -1,0 +1,2 @@
+random_6fold {'Tensile': 0.795, 'Yield': 0.798, 'Hardness': 0.81, 'Fatigue': 0.802, 'Thermal': 0.804}
+grouped_6fold {'Tensile': 0.435, 'Yield': 0.467, 'Hardness': 0.464, 'Fatigue': 0.437, 'Thermal': 0.37}

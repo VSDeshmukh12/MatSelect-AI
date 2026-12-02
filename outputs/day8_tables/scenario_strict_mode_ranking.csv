@@ -1,0 +1,22 @@
+Rank,Material_Name,closeness,Material_Category,n_rows,weight_coverage,criteria_not_applicable,criteria_questionable_used,criteria_dropped_by_mode,evidence,comparability,twin_cluster,gap_to_next,close_to_next,tied_with_neighbour,rank_p05,rank_p95,top1_share,order_stability_vs_next,order_unstable_vs_next,Flags,Rank interval (5-95%)
+1,High Carbon Steel,0.706172,Ferrous Metal,43,1.0,,,,OK,full,A,0.040074,False,False,1.0,1.0,1.0,1.0,False,TWIN-A,1.0-1.0
+2,Titanium Ti-6Al-4V,0.666098,Alloy,50,1.0,,,,OK,full,,0.038289,False,False,2.0,2.0,0.0,1.0,False,,2.0-2.0
+3,Carbon Fiber Reinforced Polymer (CFRP),0.627809,Composite,41,1.0,,Yield_Strength_MPa,,LIMITED,full,,0.009134,True,False,3.0,4.0,0.0,0.826,True,CLOSE UNSTABLE Q,3.0-4.0
+4,Medium Carbon Steel,0.618675,Ferrous Metal,38,1.0,,,,OK,full,A,0.060868,False,False,3.0,4.0,0.0,1.0,False,TWIN-A,3.0-4.0
+5,Aluminum 7075,0.557807,Non-Ferrous Metal,41,1.0,,,,OK,full,,0.044195,False,False,5.0,5.0,0.0,1.0,False,,5.0-5.0
+6,Stainless Steel 316,0.513612,Alloy,46,1.0,,Fatigue_Strength_MPa,,LIMITED,full,C,0.000205,True,False,6.0,9.0,0.0,0.498,True,CLOSE UNSTABLE TWIN-C Q,6.0-9.0
+7,Low Carbon Steel,0.513407,Ferrous Metal,42,1.0,,,,OK,full,A,0.000287,True,False,6.0,9.0,0.0,0.616,True,CLOSE UNSTABLE TWIN-A,6.0-9.0
+8,Stainless Steel 304,0.51312,Alloy,35,1.0,,Fatigue_Strength_MPa,,LIMITED,full,C,0.004941,True,False,6.0,9.0,0.0,0.882,True,CLOSE UNSTABLE TWIN-C Q,6.0-9.0
+9,Glass Fiber Reinforced Polymer (GFRP),0.508179,Composite,41,1.0,,Yield_Strength_MPa,,LIMITED,full,,0.02,False,False,7.0,9.0,0.0,0.998,False,Q,7.0-9.0
+10,Nickel Alloy Inconel 625,0.488179,Alloy,46,1.0,,,,OK,full,,0.014603,False,False,10.0,10.0,0.0,0.982,False,,10.0-10.0
+11,Aluminum Metal Matrix Composite,0.473576,Composite,37,1.0,,Yield_Strength_MPa,,LIMITED,full,,0.018696,False,False,11.0,11.0,0.0,1.0,False,Q,11.0-11.0
+12,Magnesium AZ31,0.45488,Non-Ferrous Metal,40,1.0,,,,OK,full,,0.002,True,False,12.0,13.0,0.0,0.786,True,CLOSE UNSTABLE,12.0-13.0
+13,Aluminum 6061,0.45288,Non-Ferrous Metal,31,1.0,,,,OK,full,,0.006328,True,False,12.0,13.0,0.0,0.966,False,CLOSE,12.0-13.0
+14,Brass,0.446552,Alloy,44,1.0,,,,OK,full,,0.004542,True,False,14.0,15.0,0.0,0.87,True,CLOSE UNSTABLE,14.0-15.0
+15,Cast Iron,0.44201,Ferrous Metal,45,1.0,,Yield_Strength_MPa,,LIMITED,full,,0.031311,False,False,14.0,15.0,0.0,1.0,False,Q,14.0-15.0
+16,Polyethylene HDPE,0.410699,Polymer,54,1.0,,,,OK,full,B,0.003812,True,False,16.0,16.0,0.0,1.0,False,CLOSE TWIN-B,16.0-16.0
+17,Polypropylene,0.406887,Polymer,47,1.0,,,,OK,full,B,0.002785,True,False,17.0,17.0,0.0,1.0,False,CLOSE TWIN-B,17.0-17.0
+18,Nylon 6/6,0.404102,Polymer,42,1.0,,,,OK,full,,0.005447,True,False,18.0,18.0,0.0,0.972,False,CLOSE,18.0-18.0
+19,Copper,0.398655,Non-Ferrous Metal,32,1.0,,,,OK,full,,0.001341,True,False,19.0,20.0,0.0,0.708,True,CLOSE UNSTABLE,19.0-20.0
+20,Polycarbonate,0.397314,Polymer,39,1.0,,,,OK,full,,0.041654,False,False,19.0,20.0,0.0,1.0,False,,19.0-20.0
+21,PTFE (Teflon),0.35566,Polymer,36,1.0,,,,OK,full,,,False,False,21.0,21.0,0.0,,False,,21.0-21.0

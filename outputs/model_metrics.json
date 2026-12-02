@@ -1,0 +1,83 @@
+{
+  "RandomForest": {
+    "Tensile_Strength_MPa": {
+      "R2": 0.9485,
+      "MAE": 44.89,
+      "RMSE": 75.04
+    },
+    "Yield_Strength_MPa": {
+      "R2": 0.9313,
+      "MAE": 46.53,
+      "RMSE": 68.13
+    },
+    "Hardness_HB": {
+      "R2": 0.9955,
+      "MAE": 23.92,
+      "RMSE": 42.24
+    },
+    "Fatigue_Strength_MPa": {
+      "R2": 0.9415,
+      "MAE": 25.63,
+      "RMSE": 36.73
+    },
+    "Thermal_Conductivity_W_mK": {
+      "R2": 0.9956,
+      "MAE": 2.74,
+      "RMSE": 5.49
+    }
+  },
+  "GradientBoosting": {
+    "Tensile_Strength_MPa": {
+      "R2": 0.9238,
+      "MAE": 53.15,
+      "RMSE": 91.26
+    },
+    "Yield_Strength_MPa": {
+      "R2": 0.9336,
+      "MAE": 47.46,
+      "RMSE": 66.98
+    },
+    "Hardness_HB": {
+      "R2": 0.9959,
+      "MAE": 23.8,
+      "RMSE": 40.73
+    },
+    "Fatigue_Strength_MPa": {
+      "R2": 0.9287,
+      "MAE": 28.13,
+      "RMSE": 40.58
+    },
+    "Thermal_Conductivity_W_mK": {
+      "R2": 0.9937,
+      "MAE": 3.35,
+      "RMSE": 6.59
+    }
+  },
+  "ANN_MLP": {
+    "Tensile_Strength_MPa": {
+      "R2": 0.9317,
+      "MAE": 50.12,
+      "RMSE": 86.38
+    },
+    "Yield_Strength_MPa": {
+      "R2": 0.9247,
+      "MAE": 48.29,
+      "RMSE": 71.33
+    },
+    "Hardness_HB": {
+      "R2": 0.9947,
+      "MAE": 28.46,
+      "RMSE": 45.96
+    },
+    "Fatigue_Strength_MPa": {
+      "R2": 0.931,
+      "MAE": 26.64,
+      "RMSE": 39.92
+    },
+    "Thermal_Conductivity_W_mK": {
+      "R2": 0.9947,
+      "MAE": 3.63,
+      "RMSE": 6.01
+    }
+  }
+}

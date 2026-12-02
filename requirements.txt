@@ -1,0 +1,22 @@
+# Dependency ranges.
+# scikit-learn is PINNED: the saved models/*.joblib were pickled with 1.8.0 and the
+# GradientBoosting model fails to load under 1.9.1 (see
+# outputs/grouped_validation/verification_run_sklearn1.9.1_GBmodel_unloadable.md).
+# All other lower bounds are the versions the test suite was actually run against
+# (Python 3.12.3); the upper bounds stop at the next major release, which has NOT been tested.
+scikit-learn==1.8.0
+pandas>=3.0,<4
+numpy>=2.4,<3
+joblib>=1.5,<2
+matplotlib>=3.10,<4
+reportlab>=4.4,<5
+streamlit>=1.66,<2
+plotly>=7.1,<8
+
+# Optional: only needed to run the new pytest-style tests with `pytest` (they also run as plain scripts).
+# pytest>=9.1,<10
+
+# Optional (used in original project spec instead of the sklearn equivalents
+# already wired into src/train_models.py):
+# xgboost>=2.0
+# tensorflow>=2.15

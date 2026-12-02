@@ -1,0 +1,10 @@
+Material_Name,Material_Category,weight_coverage,criteria_not_applicable,criteria_questionable_used,criteria_dropped_by_mode,evidence,comparability
+Carbon Fiber Reinforced Polymer (CFRP),Composite,1.0,,Yield_Strength_MPa,,LIMITED,full
+Stainless Steel 316,Alloy,1.0,,Fatigue_Strength_MPa,,LIMITED,full
+Stainless Steel 304,Alloy,1.0,,Fatigue_Strength_MPa,,LIMITED,full
+Glass Fiber Reinforced Polymer (GFRP),Composite,1.0,,Yield_Strength_MPa,,LIMITED,full
+Aluminum Metal Matrix Composite,Composite,1.0,,Yield_Strength_MPa,,LIMITED,full
+Zirconia Ceramic (ZrO2),Ceramic,0.8443,Yield_Strength_MPa,Fatigue_Strength_MPa,,LIMITED,PARTIAL criteria set - score not strictly comparable with full-coverage grades
+Cast Iron,Ferrous Metal,1.0,,Yield_Strength_MPa,,LIMITED,full
+Silicon Carbide (SiC),Ceramic,0.8443,Yield_Strength_MPa,Fatigue_Strength_MPa,,LIMITED,PARTIAL criteria set - score not strictly comparable with full-coverage grades
+Alumina Ceramic (Al2O3),Ceramic,0.8443,Yield_Strength_MPa,Fatigue_Strength_MPa,,LIMITED,PARTIAL criteria set - score not strictly comparable with full-coverage grades

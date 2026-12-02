@@ -1,0 +1,7 @@
+profile,n_ranked,top1,top1_closeness,top2,gap_1_2,top1_bootstrap_share,top3,n_close_pairs,n_exact_ties,n_unstable_pairs,n_pairs_flagged_any,n_limited,n_insufficient,n_partial,cr
+General Engineering,24,High Carbon Steel,0.703318,Titanium Ti-6Al-4V,0.029241,1.0,High Carbon Steel | Titanium Ti-6Al-4V | Carbon Fiber Reinforced Polymer (CFRP),12,0,8,12,9,0,3,0.011340558819078528
+Automotive,24,Carbon Fiber Reinforced Polymer (CFRP),0.66237,Titanium Ti-6Al-4V,0.028479,1.0,Carbon Fiber Reinforced Polymer (CFRP) | Titanium Ti-6Al-4V | Aluminum 7075,12,0,8,12,9,0,3,0.024923352326881292
+Aerospace,24,Carbon Fiber Reinforced Polymer (CFRP),0.811761,Titanium Ti-6Al-4V,0.018662,0.974,Carbon Fiber Reinforced Polymer (CFRP) | Titanium Ti-6Al-4V | High Carbon Steel,7,0,5,7,9,0,3,0.0047081895407614935
+Biomedical,24,Titanium Ti-6Al-4V,0.69746,Carbon Fiber Reinforced Polymer (CFRP),0.006688,0.816,Titanium Ti-6Al-4V | Carbon Fiber Reinforced Polymer (CFRP) | High Carbon Steel,12,0,7,12,9,0,3,0.008929141661602483
+Marine,24,Titanium Ti-6Al-4V,0.749321,Carbon Fiber Reinforced Polymer (CFRP),0.021789,0.998,Titanium Ti-6Al-4V | Carbon Fiber Reinforced Polymer (CFRP) | High Carbon Steel,10,0,7,10,9,0,3,0.001710481884790093
+Manufacturing,24,High Carbon Steel,0.813112,Medium Carbon Steel,0.014542,1.0,High Carbon Steel | Medium Carbon Steel | Aluminum 7075,12,0,2,12,9,0,3,0.001069886631570414

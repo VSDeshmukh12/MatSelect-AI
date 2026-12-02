@@ -1,0 +1,3924 @@
+{
+  "env": {
+    "python": "3.13.16",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "joblib": "1.6.0",
+    "dataset_sha256": "44fd3670bbd16e609fdb74febe9cfb23ac5bd891d51b2ea57cb3ee8bb14eda25",
+    "n_rows": 1000,
+    "n_grades": 24,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folds_grouped": 6
+  },
+  "results": {
+    "grouped_6fold": {
+      "RandomForest": {
+        "summary": {
+          "Tensile_Strength_MPa": {
+            "R2": {
+              "mean": 0.34536188407801316,
+              "std": 0.11664237810457725
+            },
+            "MAE": {
+              "mean": 176.45473632716931,
+              "std": 14.367484716659238
+            },
+            "RMSE": {
+              "mean": 259.3741622199244,
+              "std": 23.7128169551672
+            },
+            "fold_R2": {
+              "mean": -0.22735703545591737,
+              "std": 1.8582554037325947,
+              "min": -8.22934133614607,
+              "max": 0.9806625246317676,
+              "n_folds": 30
+            }
+          },
+          "Yield_Strength_MPa": {
+            "R2": {
+              "mean": 0.2343566533998968,
+              "std": 0.11009539404998815
+            },
+            "MAE": {
+              "mean": 159.82721922496893,
+              "std": 8.210764656774591
+            },
+            "RMSE": {
+              "mean": 214.24693911301242,
+              "std": 15.211743349660747
+            },
+            "fold_R2": {
+              "mean": -0.2213765195821036,
+              "std": 1.002085103399242,
+              "min": -3.7858772415267232,
+              "max": 0.6674505734100004,
+              "n_folds": 30
+            }
+          },
+          "Hardness_HB": {
+            "R2": {
+              "mean": 0.697763522535688,
+              "std": 0.09747117783336626
+            },
+            "MAE": {
+              "mean": 134.94305400026533,
+              "std": 24.480673078532423
+            },
+            "RMSE": {
+              "mean": 323.8660534046335,
+              "std": 54.16826747605186
+            },
+            "fold_R2": {
+              "mean": 0.1884467079437309,
+              "std": 0.7322957881628624,
+              "min": -1.865706029534881,
+              "max": 0.9963590375335386,
+              "n_folds": 30
+            }
+          },
+          "Fatigue_Strength_MPa": {
+            "R2": {
+              "mean": 0.428638036274577,
+              "std": 0.08174509404779765
+            },
+            "MAE": {
+              "mean": 76.97478686346213,
+              "std": 4.976209373982229
+            },
+            "RMSE": {
+              "mean": 112.45828626216924,
+              "std": 7.95176646150292
+            },
+            "fold_R2": {
+              "mean": 0.12977227072757855,
+              "std": 1.0209120769591458,
+              "min": -3.5937917466582094,
+              "max": 0.9574313766400313,
+              "n_folds": 30
+            }
+          },
+          "Thermal_Conductivity_W_mK": {
+            "R2": {
+              "mean": 0.05877947999304252,
+              "std": 0.08302134763594443
+            },
+            "MAE": {
+              "mean": 39.545983800958,
+              "std": 3.1266974198314723
+            },
+            "RMSE": {
+              "mean": 78.32875893103918,
+              "std": 3.4568894763121154
+            },
+            "fold_R2": {
+              "mean": -1.1769378091917828,
+              "std": 4.205172828285625,
+              "min": -22.74319635041427,
+              "max": 0.955594199855464,
+              "n_folds": 30
+            }
+          }
+        },
+        "per_repeat_pooled": [
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.48923518366992913,
+              "MAE": 154.2577554409653,
+              "RMSE": 230.0615129928259
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.34108862559253683,
+              "MAE": 150.88676389904415,
+              "RMSE": 199.25388203962834
+            },
+            "Hardness_HB": {
+              "R2": 0.7002215847398802,
+              "MAE": 132.52372226058796,
+              "RMSE": 327.0267626913347
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.43331725198563587,
+              "MAE": 78.5017456866003,
+              "RMSE": 112.27647286111777
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": 0.07221810462625988,
+              "MAE": 39.238144608549504,
+              "RMSE": 77.84326285163134
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.24798522616875762,
+              "MAE": 197.97285652808011,
+              "RMSE": 279.1558100055857
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.2051738596479208,
+              "MAE": 160.15461371977716,
+              "RMSE": 218.84133733037106
+            },
+            "Hardness_HB": {
+              "R2": 0.69939109392571,
+              "MAE": 135.5856928247053,
+              "RMSE": 327.47943851293826
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.29204031939985664,
+              "MAE": 84.10667435748331,
+              "RMSE": 125.49401889081888
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": 0.16322677568306598,
+              "MAE": 37.31176468378342,
+              "RMSE": 73.92681095610216
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.4856361898831023,
+              "MAE": 169.56685240150358,
+              "RMSE": 230.87062952023837
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.35020754392099807,
+              "MAE": 152.40828229924927,
+              "RMSE": 197.87030429892036
+            },
+            "Hardness_HB": {
+              "R2": 0.5372152001101251,
+              "MAE": 177.07153099488764,
+              "RMSE": 406.32417157311085
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.5088552891756652,
+              "MAE": 74.77509885974595,
+              "RMSE": 104.52580020673206
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": 0.13111296192824495,
+              "MAE": 35.16417335564083,
+              "RMSE": 75.3320426998059
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.2329119443492378,
+              "MAE": 179.84006906385534,
+              "RMSE": 281.9396102252211
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.2277632431041151,
+              "MAE": 161.78140106931218,
+              "RMSE": 215.70912830696435
+            },
+            "Hardness_HB": {
+              "R2": 0.8448367551839604,
+              "MAE": 100.60190855508185,
+              "RMSE": 235.27595344324283
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.5134765976914148,
+              "MAE": 69.00606823734032,
+              "RMSE": 104.03288272876107
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": -0.04128216523925565,
+              "MAE": 43.56668543663842,
+              "RMSE": 82.46739945276288
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.2710408763190387,
+              "MAE": 180.6361482014421,
+              "RMSE": 274.8432483557512
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.0475499947339133,
+              "MAE": 173.90503513746185,
+              "RMSE": 239.56004358917806
+            },
+            "Hardness_HB": {
+              "R2": 0.7071529787187634,
+              "MAE": 128.93241536606385,
+              "RMSE": 323.22394080254094
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.39550072312031226,
+              "MAE": 78.48434717614069,
+              "RMSE": 115.96225662341637
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": -0.031378277033102586,
+              "MAE": 42.44915092017779,
+              "RMSE": 82.07427869489364
+            }
+          }
+        ],
+        "seeds": [
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "held_out_grades_per_fold": [
+          [
+            [
+              "Alumina Ceramic (Al2O3)",
+              "Glass Fiber Reinforced Polymer (GFRP)",
+              "Polycarbonate",
+              "Polypropylene"
+            ],
+            [
+              "Aluminum 6061",
+              "High Carbon Steel",
+              "Magnesium AZ31",
+              "Nickel Alloy Inconel 625"
+            ],
+            [
+              "Aluminum 7075",
+              "Carbon Fiber Reinforced Polymer (CFRP)",
+              "Medium Carbon Steel",
+              "Stainless Steel 316"
+            ],
+            [
+              "Aluminum Metal Matrix Composite",
+              "Brass",
+              "PTFE (Teflon)",
+              "Titanium Ti-6Al-4V"
+            ],
+            [
+              "Copper",
+              "Polyethylene HDPE",
+              "Stainless Steel 304",
+              "Zirconia Ceramic (ZrO2)"
+            ],
+            [
+              "Cast Iron",
+              "Low Carbon Steel",
+              "Nylon 6/6",
+              "Silicon Carbide (SiC)"
+            ]
+          ],
+          [
+            [
+              "Carbon Fiber Reinforced Polymer (CFRP)",
+              "Cast Iron",
+              "Low Carbon Steel",
+              "Nickel Alloy Inconel 625"
+            ],
+            [
+              "Glass Fiber Reinforced Polymer (GFRP)",
+              "Medium Carbon Steel",
+              "PTFE (Teflon)",
+              "Zirconia Ceramic (ZrO2)"
+            ],
+            [
+              "Aluminum 6061",
+              "High Carbon Steel",
+              "Magnesium AZ31",
+              "Polypropylene"
+            ],
+            [
+              "Aluminum Metal Matrix Composite",
+              "Copper",
+              "Stainless Steel 304",
+              "Titanium Ti-6Al-4V"
+            ],
+            [
+              "Aluminum 7075",
+              "Nylon 6/6",
+              "Silicon Carbide (SiC)",
+              "Stainless Steel 316"
+            ],
+            [
+              "Alumina Ceramic (Al2O3)",
+              "Brass",
+              "Polycarbonate",
+              "Polyethylene HDPE"
+            ]
+          ],
+          [
+            [
+              "Aluminum 6061",
+              "Aluminum 7075",
+              "Magnesium AZ31",
+              "Polypropylene"
+            ],
+            [
+              "Brass",
+              "Carbon Fiber Reinforced Polymer (CFRP)",
+              "Nylon 6/6",
+              "Polycarbonate"
+            ],
+            [
+              "Cast Iron",
+              "High Carbon Steel",
+              "Medium Carbon Steel",
+              "Stainless Steel 316"
+            ],
+            [
+              "Copper",
+              "Glass Fiber Reinforced Polymer (GFRP)",
+              "Low Carbon Steel",
+              "Zirconia Ceramic (ZrO2)"
+            ],
+            [
+              "Alumina Ceramic (Al2O3)",
+              "PTFE (Teflon)",
+              "Silicon Carbide (SiC)",
+              "Titanium Ti-6Al-4V"
+            ],
+            [
+              "Aluminum Metal Matrix Composite",
+              "Nickel Alloy Inconel 625",
+              "Polyethylene HDPE",
+              "Stainless Steel 304"
+            ]
+          ],
+          [
+            [
+              "Low Carbon Steel",
+              "Nickel Alloy Inconel 625",
+              "Polycarbonate",
+              "Stainless Steel 304"
+            ],
+            [
+              "Polyethylene HDPE",
+              "Silicon Carbide (SiC)",
+              "Stainless Steel 316",
+              "Zirconia Ceramic (ZrO2)"
+            ],
+            [
+              "Aluminum 7075",
+              "Copper",
+              "Medium Carbon Steel",
+              "Polypropylene"
+            ],
+            [
+              "Carbon Fiber Reinforced Polymer (CFRP)",
+              "Cast Iron",
+              "Glass Fiber Reinforced Polymer (GFRP)",
+              "High Carbon Steel"
+            ],
+            [
+              "Aluminum 6061",
+              "Brass",
+              "Nylon 6/6",
+              "PTFE (Teflon)"
+            ],
+            [
+              "Alumina Ceramic (Al2O3)",
+              "Aluminum Metal Matrix Composite",
+              "Magnesium AZ31",
+              "Titanium Ti-6Al-4V"
+            ]
+          ],
+          [
+            [
+              "Aluminum 6061",
+              "Aluminum Metal Matrix Composite",
+              "Brass",
+              "Medium Carbon Steel"
+            ],
+            [
+              "Nickel Alloy Inconel 625",
+              "Nylon 6/6",
+              "Polyethylene HDPE",
+              "Zirconia Ceramic (ZrO2)"
+            ],
+            [
+              "Cast Iron",
+              "High Carbon Steel",
+              "Low Carbon Steel",
+              "PTFE (Teflon)"
+            ],
+            [
+              "Alumina Ceramic (Al2O3)",
+              "Aluminum 7075",
+              "Copper",
+              "Titanium Ti-6Al-4V"
+            ],
+            [
+              "Magnesium AZ31",
+              "Polycarbonate",
+              "Polypropylene",
+              "Stainless Steel 316"
+            ],
+            [
+              "Carbon Fiber Reinforced Polymer (CFRP)",
+              "Glass Fiber Reinforced Polymer (GFRP)",
+              "Silicon Carbide (SiC)",
+              "Stainless Steel 304"
+            ]
+          ]
+        ],
+        "unseen_category_values_at_transform": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "GradientBoosting": {
+        "summary": {
+          "Tensile_Strength_MPa": {
+            "R2": {
+              "mean": 0.45259192535488024,
+              "std": 0.03954203381000044
+            },
+            "MAE": {
+              "mean": 168.28467623734062,
+              "std": 6.061637777364408
+            },
+            "RMSE": {
+              "mean": 238.01557964164394,
+              "std": 8.605955096195533
+            },
+            "fold_R2": {
+              "mean": 0.11403681444201878,
+              "std": 0.9227139403059721,
+              "min": -3.5557403713964133,
+              "max": 0.9817797903058239,
+              "n_folds": 30
+            }
+          },
+          "Yield_Strength_MPa": {
+            "R2": {
+              "mean": 0.3916617271567408,
+              "std": 0.08829696044072659
+            },
+            "MAE": {
+              "mean": 142.74881056991214,
+              "std": 5.237612455023401
+            },
+            "RMSE": {
+              "mean": 190.9711410243831,
+              "std": 13.597656566652217
+            },
+            "fold_R2": {
+              "mean": 0.1402208290063345,
+              "std": 0.5026000283890307,
+              "min": -1.2125985138674378,
+              "max": 0.8774567809746598,
+              "n_folds": 30
+            }
+          },
+          "Hardness_HB": {
+            "R2": {
+              "mean": 0.7160340411073812,
+              "std": 0.08928593955566615
+            },
+            "MAE": {
+              "mean": 137.68956258461913,
+              "std": 17.78788587258261
+            },
+            "RMSE": {
+              "mean": 314.4054296528214,
+              "std": 49.543983458214896
+            },
+            "fold_R2": {
+              "mean": 0.16431674010787448,
+              "std": 0.9474401717193489,
+              "min": -3.704819324235271,
+              "max": 0.9812964053202184,
+              "n_folds": 30
+            }
+          },
+          "Fatigue_Strength_MPa": {
+            "R2": {
+              "mean": 0.5442144013986251,
+              "std": 0.04268057927898347
+            },
+            "MAE": {
+              "mean": 70.22786284549699,
+              "std": 4.585902182584062
+            },
+            "RMSE": {
+              "mean": 100.58203011622496,
+              "std": 4.724976320683598
+            },
+            "fold_R2": {
+              "mean": 0.3095117932356871,
+              "std": 0.6245518758025917,
+              "min": -1.646244961788618,
+              "max": 0.9564742753778701,
+              "n_folds": 30
+            }
+          },
+          "Thermal_Conductivity_W_mK": {
+            "R2": {
+              "mean": 0.05703582896598083,
+              "std": 0.05669560760368424
+            },
+            "MAE": {
+              "mean": 41.746067499615165,
+              "std": 3.013640365239592
+            },
+            "RMSE": {
+              "mean": 78.44285076476004,
+              "std": 2.334939306270421
+            },
+            "fold_R2": {
+              "mean": -7.330622709514626,
+              "std": 35.4053754818534,
+              "min": -197.71838193046807,
+              "max": 0.8175118544678376,
+              "n_folds": 30
+            }
+          }
+        },
+        "per_repeat_pooled": [
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.5048363203688078,
+              "MAE": 161.28931686905915,
+              "RMSE": 226.52068986968584
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.47510901958919327,
+              "MAE": 137.05376095085344,
+              "RMSE": 177.8393425574054
+            },
+            "Hardness_HB": {
+              "R2": 0.7222826342956777,
+              "MAE": 136.5654123916209,
+              "RMSE": 314.7636944236446
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.6082075309457852,
+              "MAE": 65.50057604644556,
+              "RMSE": 93.35698277445687
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": 0.10117190180498803,
+              "MAE": 39.3308841408242,
+              "RMSE": 76.6189868366951
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.4450062252757283,
+              "MAE": 173.8009439498707,
+              "RMSE": 239.8156608254145
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.4637499624723699,
+              "MAE": 141.0883927665823,
+              "RMSE": 179.75333511339417
+            },
+            "Hardness_HB": {
+              "R2": 0.7396814367918148,
+              "MAE": 128.85038191100415,
+              "RMSE": 304.7443656420852
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.4806497471000679,
+              "MAE": 75.61860028128294,
+              "RMSE": 107.48526685099341
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": 0.040201412689980454,
+              "MAE": 42.47743719702665,
+              "RMSE": 79.17501199178473
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.487888109494541,
+              "MAE": 176.77825414029772,
+              "RMSE": 230.36469152576024
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.43460971980628416,
+              "MAE": 140.1177009211492,
+              "RMSE": 184.57269699679094
+            },
+            "Hardness_HB": {
+              "R2": 0.5600116873931704,
+              "MAE": 170.4350708417469,
+              "RMSE": 396.1901607150627
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.519177703979187,
+              "MAE": 75.79527242719837,
+              "RMSE": 103.42155522041108
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": 0.11802690961274453,
+              "MAE": 38.820026173091236,
+              "RMSE": 75.8971996140167
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.42977010551456085,
+              "MAE": 162.82671192627515,
+              "RMSE": 243.0851762390521
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.34379709135578185,
+              "MAE": 142.98900827335092,
+              "RMSE": 198.84394220222686
+            },
+            "Hardness_HB": {
+              "R2": 0.838108857803135,
+              "MAE": 117.05543661531512,
+              "RMSE": 240.32262500592492
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.5611528849192371,
+              "MAE": 65.82066174693682,
+              "RMSE": 98.80419614075376
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": 0.06866962471319316,
+              "MAE": 40.90019909293637,
+              "RMSE": 77.99198403315644
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.3954588661207633,
+              "MAE": 166.72815430120036,
+              "RMSE": 250.29167974830708
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.2410428425600749,
+              "MAE": 152.49518993762482,
+              "RMSE": 213.84638825209797
+            },
+            "Hardness_HB": {
+              "R2": 0.7200855892531082,
+              "MAE": 135.5415111634086,
+              "RMSE": 316.00630247738934
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.5518841400488486,
+              "MAE": 68.40420372562123,
+              "RMSE": 99.84214959450956
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": -0.04289070399100203,
+              "MAE": 47.201790894197345,
+              "RMSE": 82.5310713481472
+            }
+          }
+        ],
+        "seeds": [
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "held_out_grades_per_fold": [
+          [
+            [
+              "Alumina Ceramic (Al2O3)",
+              "Glass Fiber Reinforced Polymer (GFRP)",
+              "Polycarbonate",
+              "Polypropylene"
+            ],
+            [
+              "Aluminum 6061",
+              "High Carbon Steel",
+              "Magnesium AZ31",
+              "Nickel Alloy Inconel 625"
+            ],
+            [
+              "Aluminum 7075",
+              "Carbon Fiber Reinforced Polymer (CFRP)",
+              "Medium Carbon Steel",
+              "Stainless Steel 316"
+            ],
+            [
+              "Aluminum Metal Matrix Composite",
+              "Brass",
+              "PTFE (Teflon)",
+              "Titanium Ti-6Al-4V"
+            ],
+            [
+              "Copper",
+              "Polyethylene HDPE",
+              "Stainless Steel 304",
+              "Zirconia Ceramic (ZrO2)"
+            ],
+            [
+              "Cast Iron",
+              "Low Carbon Steel",
+              "Nylon 6/6",
+              "Silicon Carbide (SiC)"
+            ]
+          ],
+          [
+            [
+              "Carbon Fiber Reinforced Polymer (CFRP)",
+              "Cast Iron",
+              "Low Carbon Steel",
+              "Nickel Alloy Inconel 625"
+            ],
+            [
+              "Glass Fiber Reinforced Polymer (GFRP)",
+              "Medium Carbon Steel",
+              "PTFE (Teflon)",
+              "Zirconia Ceramic (ZrO2)"
+            ],
+            [
+              "Aluminum 6061",
+              "High Carbon Steel",
+              "Magnesium AZ31",
+              "Polypropylene"
+            ],
+            [
+              "Aluminum Metal Matrix Composite",
+              "Copper",
+              "Stainless Steel 304",
+              "Titanium Ti-6Al-4V"
+            ],
+            [
+              "Aluminum 7075",
+              "Nylon 6/6",
+              "Silicon Carbide (SiC)",
+              "Stainless Steel 316"
+            ],
+            [
+              "Alumina Ceramic (Al2O3)",
+              "Brass",
+              "Polycarbonate",
+              "Polyethylene HDPE"
+            ]
+          ],
+          [
+            [
+              "Aluminum 6061",
+              "Aluminum 7075",
+              "Magnesium AZ31",
+              "Polypropylene"
+            ],
+            [
+              "Brass",
+              "Carbon Fiber Reinforced Polymer (CFRP)",
+              "Nylon 6/6",
+              "Polycarbonate"
+            ],
+            [
+              "Cast Iron",
+              "High Carbon Steel",
+              "Medium Carbon Steel",
+              "Stainless Steel 316"
+            ],
+            [
+              "Copper",
+              "Glass Fiber Reinforced Polymer (GFRP)",
+              "Low Carbon Steel",
+              "Zirconia Ceramic (ZrO2)"
+            ],
+            [
+              "Alumina Ceramic (Al2O3)",
+              "PTFE (Teflon)",
+              "Silicon Carbide (SiC)",
+              "Titanium Ti-6Al-4V"
+            ],
+            [
+              "Aluminum Metal Matrix Composite",
+              "Nickel Alloy Inconel 625",
+              "Polyethylene HDPE",
+              "Stainless Steel 304"
+            ]
+          ],
+          [
+            [
+              "Low Carbon Steel",
+              "Nickel Alloy Inconel 625",
+              "Polycarbonate",
+              "Stainless Steel 304"
+            ],
+            [
+              "Polyethylene HDPE",
+              "Silicon Carbide (SiC)",
+              "Stainless Steel 316",
+              "Zirconia Ceramic (ZrO2)"
+            ],
+            [
+              "Aluminum 7075",
+              "Copper",
+              "Medium Carbon Steel",
+              "Polypropylene"
+            ],
+            [
+              "Carbon Fiber Reinforced Polymer (CFRP)",
+              "Cast Iron",
+              "Glass Fiber Reinforced Polymer (GFRP)",
+              "High Carbon Steel"
+            ],
+            [
+              "Aluminum 6061",
+              "Brass",
+              "Nylon 6/6",
+              "PTFE (Teflon)"
+            ],
+            [
+              "Alumina Ceramic (Al2O3)",
+              "Aluminum Metal Matrix Composite",
+              "Magnesium AZ31",
+              "Titanium Ti-6Al-4V"
+            ]
+          ],
+          [
+            [
+              "Aluminum 6061",
+              "Aluminum Metal Matrix Composite",
+              "Brass",
+              "Medium Carbon Steel"
+            ],
+            [
+              "Nickel Alloy Inconel 625",
+              "Nylon 6/6",
+              "Polyethylene HDPE",
+              "Zirconia Ceramic (ZrO2)"
+            ],
+            [
+              "Cast Iron",
+              "High Carbon Steel",
+              "Low Carbon Steel",
+              "PTFE (Teflon)"
+            ],
+            [
+              "Alumina Ceramic (Al2O3)",
+              "Aluminum 7075",
+              "Copper",
+              "Titanium Ti-6Al-4V"
+            ],
+            [
+              "Magnesium AZ31",
+              "Polycarbonate",
+              "Polypropylene",
+              "Stainless Steel 316"
+            ],
+            [
+              "Carbon Fiber Reinforced Polymer (CFRP)",
+              "Glass Fiber Reinforced Polymer (GFRP)",
+              "Silicon Carbide (SiC)",
+              "Stainless Steel 304"
+            ]
+          ]
+        ],
+        "unseen_category_values_at_transform": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "ANN_MLP": {
+        "summary": {
+          "Tensile_Strength_MPa": {
+            "R2": {
+              "mean": 0.3951451508648275,
+              "std": 0.049446251180494165
+            },
+            "MAE": {
+              "mean": 180.43953821509876,
+              "std": 2.811830848543954
+            },
+            "RMSE": {
+              "mean": 250.14984241331211,
+              "std": 10.173014146361817
+            },
+            "fold_R2": {
+              "mean": -0.11489233209351439,
+              "std": 1.1776134219539245,
+              "min": -4.990289075537213,
+              "max": 0.9463920773249489,
+              "n_folds": 30
+            }
+          },
+          "Yield_Strength_MPa": {
+            "R2": {
+              "mean": 0.2499720223299704,
+              "std": 0.050218904573372226
+            },
+            "MAE": {
+              "mean": 153.4690093921892,
+              "std": 7.986785171694841
+            },
+            "RMSE": {
+              "mean": 212.46707097645617,
+              "std": 7.07119933579533
+            },
+            "fold_R2": {
+              "mean": -0.19038939795433402,
+              "std": 1.0189474907024512,
+              "min": -3.855051913579559,
+              "max": 0.9349196786684816,
+              "n_folds": 30
+            }
+          },
+          "Hardness_HB": {
+            "R2": {
+              "mean": 0.6643763709970945,
+              "std": 0.09763929727169982
+            },
+            "MAE": {
+              "mean": 195.17499775107956,
+              "std": 20.55527366481802
+            },
+            "RMSE": {
+              "mean": 342.6946394875965,
+              "std": 47.9033799789015
+            },
+            "fold_R2": {
+              "mean": -9.210187882026037,
+              "std": 30.728537794240054,
+              "min": -169.39705091320084,
+              "max": 0.9786510690626112,
+              "n_folds": 30
+            }
+          },
+          "Fatigue_Strength_MPa": {
+            "R2": {
+              "mean": 0.4430343134895643,
+              "std": 0.05959209268984674
+            },
+            "MAE": {
+              "mean": 82.52546482743313,
+              "std": 6.763341035515572
+            },
+            "RMSE": {
+              "mean": 111.15324643934564,
+              "std": 5.89945611041686
+            },
+            "fold_R2": {
+              "mean": 0.012639273689319037,
+              "std": 0.8355964695137994,
+              "min": -2.642968595878153,
+              "max": 0.9229585105670729,
+              "n_folds": 30
+            }
+          },
+          "Thermal_Conductivity_W_mK": {
+            "R2": {
+              "mean": -0.1334225202714796,
+              "std": 0.06943135418494016
+            },
+            "MAE": {
+              "mean": 51.73505397661675,
+              "std": 3.5635395053057173
+            },
+            "RMSE": {
+              "mean": 85.99718985840661,
+              "std": 2.6733519810389255
+            },
+            "fold_R2": {
+              "mean": -10.748578016662066,
+              "std": 51.85239465301739,
+              "min": -289.79293238801193,
+              "max": 0.7981487790233067,
+              "n_folds": 30
+            }
+          }
+        },
+        "per_repeat_pooled": [
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.4479252806486539,
+              "MAE": 178.82354191565486,
+              "RMSE": 239.18415995702205
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.2838813523345093,
+              "MAE": 144.9082060252226,
+              "RMSE": 207.7235712878864
+            },
+            "Hardness_HB": {
+              "R2": 0.6777197640176218,
+              "MAE": 189.849286182891,
+              "RMSE": 339.0782647612993
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.48534274051350235,
+              "MAE": 76.66591191981551,
+              "RMSE": 106.99853139495589
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": -0.16673289924924894,
+              "MAE": 55.4431985282938,
+              "RMSE": 87.29388190281806
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.4365307888693346,
+              "MAE": 176.3749842704503,
+              "RMSE": 241.63986256607262
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.16660381737239782,
+              "MAE": 164.2766852582666,
+              "RMSE": 224.08822809784226
+            },
+            "Hardness_HB": {
+              "R2": 0.706877628591895,
+              "MAE": 175.18280777039914,
+              "RMSE": 323.3758611498751
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.49334327177310666,
+              "MAE": 77.40910671087515,
+              "RMSE": 106.16360866343139
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": -0.1926720290665187,
+              "MAE": 54.77650514305228,
+              "RMSE": 88.2589185592331
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.41938114894367184,
+              "MAE": 184.41788592414727,
+              "RMSE": 245.28955245938144
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.256113598307522,
+              "MAE": 157.3822831901456,
+              "RMSE": 211.712548041048
+            },
+            "Hardness_HB": {
+              "R2": 0.4814291785152546,
+              "MAE": 233.84508997490948,
+              "RMSE": 430.1175405387691
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.3758394800854584,
+              "MAE": 93.0455168527382,
+              "RMSE": 117.83299397546351
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": -0.010038650437117047,
+              "MAE": 45.7683445941191,
+              "RMSE": 81.22076601176036
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.3439839496063478,
+              "MAE": 180.0408547879439,
+              "RMSE": 260.7298275466644
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.3136644586610895,
+              "MAE": 143.51277954235954,
+              "RMSE": 203.35812722216616
+            },
+            "Hardness_HB": {
+              "R2": 0.7734004663019761,
+              "MAE": 181.42680998147966,
+              "RMSE": 284.3234114760403
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.4958852010398387,
+              "MAE": 77.39489496460035,
+              "RMSE": 105.89695897999628
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": -0.10533255267216401,
+              "MAE": 49.829472200062284,
+              "RMSE": 84.96588098755784
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.32790458625612917,
+              "MAE": 182.54042417729755,
+              "RMSE": 263.9058095374202
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.22959688497433317,
+              "MAE": 157.26509294495153,
+              "RMSE": 215.45288023333802
+            },
+            "Hardness_HB": {
+              "R2": 0.6824548175587244,
+              "MAE": 195.57099484571845,
+              "RMSE": 336.57811951199864
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.3647608740359154,
+              "MAE": 88.11189368913648,
+              "RMSE": 118.87413918288114
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": -0.19233646993234932,
+              "MAE": 52.85774941755626,
+              "RMSE": 88.24650183066373
+            }
+          }
+        ],
+        "seeds": [
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "held_out_grades_per_fold": [
+          [
+            [
+              "Alumina Ceramic (Al2O3)",
+              "Glass Fiber Reinforced Polymer (GFRP)",
+              "Polycarbonate",
+              "Polypropylene"
+            ],
+            [
+              "Aluminum 6061",
+              "High Carbon Steel",
+              "Magnesium AZ31",
+              "Nickel Alloy Inconel 625"
+            ],
+            [
+              "Aluminum 7075",
+              "Carbon Fiber Reinforced Polymer (CFRP)",
+              "Medium Carbon Steel",
+              "Stainless Steel 316"
+            ],
+            [
+              "Aluminum Metal Matrix Composite",
+              "Brass",
+              "PTFE (Teflon)",
+              "Titanium Ti-6Al-4V"
+            ],
+            [
+              "Copper",
+              "Polyethylene HDPE",
+              "Stainless Steel 304",
+              "Zirconia Ceramic (ZrO2)"
+            ],
+            [
+              "Cast Iron",
+              "Low Carbon Steel",
+              "Nylon 6/6",
+              "Silicon Carbide (SiC)"
+            ]
+          ],
+          [
+            [
+              "Carbon Fiber Reinforced Polymer (CFRP)",
+              "Cast Iron",
+              "Low Carbon Steel",
+              "Nickel Alloy Inconel 625"
+            ],
+            [
+              "Glass Fiber Reinforced Polymer (GFRP)",
+              "Medium Carbon Steel",
+              "PTFE (Teflon)",
+              "Zirconia Ceramic (ZrO2)"
+            ],
+            [
+              "Aluminum 6061",
+              "High Carbon Steel",
+              "Magnesium AZ31",
+              "Polypropylene"
+            ],
+            [
+              "Aluminum Metal Matrix Composite",
+              "Copper",
+              "Stainless Steel 304",
+              "Titanium Ti-6Al-4V"
+            ],
+            [
+              "Aluminum 7075",
+              "Nylon 6/6",
+              "Silicon Carbide (SiC)",
+              "Stainless Steel 316"
+            ],
+            [
+              "Alumina Ceramic (Al2O3)",
+              "Brass",
+              "Polycarbonate",
+              "Polyethylene HDPE"
+            ]
+          ],
+          [
+            [
+              "Aluminum 6061",
+              "Aluminum 7075",
+              "Magnesium AZ31",
+              "Polypropylene"
+            ],
+            [
+              "Brass",
+              "Carbon Fiber Reinforced Polymer (CFRP)",
+              "Nylon 6/6",
+              "Polycarbonate"
+            ],
+            [
+              "Cast Iron",
+              "High Carbon Steel",
+              "Medium Carbon Steel",
+              "Stainless Steel 316"
+            ],
+            [
+              "Copper",
+              "Glass Fiber Reinforced Polymer (GFRP)",
+              "Low Carbon Steel",
+              "Zirconia Ceramic (ZrO2)"
+            ],
+            [
+              "Alumina Ceramic (Al2O3)",
+              "PTFE (Teflon)",
+              "Silicon Carbide (SiC)",
+              "Titanium Ti-6Al-4V"
+            ],
+            [
+              "Aluminum Metal Matrix Composite",
+              "Nickel Alloy Inconel 625",
+              "Polyethylene HDPE",
+              "Stainless Steel 304"
+            ]
+          ],
+          [
+            [
+              "Low Carbon Steel",
+              "Nickel Alloy Inconel 625",
+              "Polycarbonate",
+              "Stainless Steel 304"
+            ],
+            [
+              "Polyethylene HDPE",
+              "Silicon Carbide (SiC)",
+              "Stainless Steel 316",
+              "Zirconia Ceramic (ZrO2)"
+            ],
+            [
+              "Aluminum 7075",
+              "Copper",
+              "Medium Carbon Steel",
+              "Polypropylene"
+            ],
+            [
+              "Carbon Fiber Reinforced Polymer (CFRP)",
+              "Cast Iron",
+              "Glass Fiber Reinforced Polymer (GFRP)",
+              "High Carbon Steel"
+            ],
+            [
+              "Aluminum 6061",
+              "Brass",
+              "Nylon 6/6",
+              "PTFE (Teflon)"
+            ],
+            [
+              "Alumina Ceramic (Al2O3)",
+              "Aluminum Metal Matrix Composite",
+              "Magnesium AZ31",
+              "Titanium Ti-6Al-4V"
+            ]
+          ],
+          [
+            [
+              "Aluminum 6061",
+              "Aluminum Metal Matrix Composite",
+              "Brass",
+              "Medium Carbon Steel"
+            ],
+            [
+              "Nickel Alloy Inconel 625",
+              "Nylon 6/6",
+              "Polyethylene HDPE",
+              "Zirconia Ceramic (ZrO2)"
+            ],
+            [
+              "Cast Iron",
+              "High Carbon Steel",
+              "Low Carbon Steel",
+              "PTFE (Teflon)"
+            ],
+            [
+              "Alumina Ceramic (Al2O3)",
+              "Aluminum 7075",
+              "Copper",
+              "Titanium Ti-6Al-4V"
+            ],
+            [
+              "Magnesium AZ31",
+              "Polycarbonate",
+              "Polypropylene",
+              "Stainless Steel 316"
+            ],
+            [
+              "Carbon Fiber Reinforced Polymer (CFRP)",
+              "Glass Fiber Reinforced Polymer (GFRP)",
+              "Silicon Carbide (SiC)",
+              "Stainless Steel 304"
+            ]
+          ]
+        ],
+        "unseen_category_values_at_transform": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "mean_baseline": {
+        "summary": {
+          "Tensile_Strength_MPa": {
+            "R2": {
+              "mean": -0.09864421443918059,
+              "std": 0.03499390891718495
+            },
+            "MAE": {
+              "mean": 268.3375653733234,
+              "std": 4.965454237621845
+            },
+            "RMSE": {
+              "mean": 337.3702995196389,
+              "std": 5.378075825570244
+            },
+            "fold_R2": {
+              "mean": -0.6626274066129556,
+              "std": 0.8942400724227173,
+              "min": -3.2786283466763013,
+              "max": -5.5431249530890625e-05,
+              "n_folds": 30
+            }
+          },
+          "Yield_Strength_MPa": {
+            "R2": {
+              "mean": -0.0927676352578631,
+              "std": 0.02755332605743915
+            },
+            "MAE": {
+              "mean": 197.69976407572807,
+              "std": 3.0197201043627033
+            },
+            "RMSE": {
+              "mean": 256.5795503062124,
+              "std": 3.2650973588991974
+            },
+            "fold_R2": {
+              "mean": -0.7296658396587062,
+              "std": 1.2451358292873091,
+              "min": -4.452844364929826,
+              "max": -3.8629229496045525e-05,
+              "n_folds": 30
+            }
+          },
+          "Hardness_HB": {
+            "R2": {
+              "mean": -0.10022727581906365,
+              "std": 0.04885958820652885
+            },
+            "MAE": {
+              "mean": 390.887571197787,
+              "std": 13.669657127036192
+            },
+            "RMSE": {
+              "mean": 626.3519917128124,
+              "std": 13.830976541671381
+            },
+            "fold_R2": {
+              "mean": -28.512557288128413,
+              "std": 74.12328203545283,
+              "min": -367.68552369916773,
+              "max": -0.011547693179868368,
+              "n_folds": 30
+            }
+          },
+          "Fatigue_Strength_MPa": {
+            "R2": {
+              "mean": -0.0889788067606608,
+              "std": 0.0275110010216634
+            },
+            "MAE": {
+              "mean": 130.31905632490515,
+              "std": 2.2338841530153615
+            },
+            "RMSE": {
+              "mean": 155.63014684233195,
+              "std": 1.9688996089025836
+            },
+            "fold_R2": {
+              "mean": -1.0357793505107966,
+              "std": 2.0220738246182153,
+              "min": -8.186438035202293,
+              "max": -0.0026311954720494857,
+              "n_folds": 30
+            }
+          },
+          "Thermal_Conductivity_W_mK": {
+            "R2": {
+              "mean": -0.07255653736236031,
+              "std": 0.03308347428826889
+            },
+            "MAE": {
+              "mean": 59.5552025270865,
+              "std": 1.0880824540235754
+            },
+            "RMSE": {
+              "mean": 83.68679313480258,
+              "std": 1.2858091195892891
+            },
+            "fold_R2": {
+              "mean": -10.24352814709425,
+              "std": 46.640467552046886,
+              "min": -260.6473067353461,
+              "max": -0.021423065769420768,
+              "n_folds": 30
+            }
+          }
+        },
+        "per_repeat_pooled": [
+          {
+            "Tensile_Strength_MPa": {
+              "R2": -0.14411588740483805,
+              "MAE": 276.4165170757464,
+              "RMSE": 344.3249499106629
+            },
+            "Yield_Strength_MPa": {
+              "R2": -0.1054715485475024,
+              "MAE": 200.2216758359323,
+              "RMSE": 258.0875613290812
+            },
+            "Hardness_HB": {
+              "R2": -0.05773592037977049,
+              "MAE": 378.5721089124518,
+              "RMSE": 614.287590526182
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": -0.12140969557519665,
+              "MAE": 132.37579945920197,
+              "RMSE": 157.94319485002043
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": -0.036498516687988536,
+              "MAE": 58.2364991739176,
+              "RMSE": 82.27775384553514
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": -0.1287792176457745,
+              "MAE": 271.4134373562758,
+              "RMSE": 342.00935637669625
+            },
+            "Yield_Strength_MPa": {
+              "R2": -0.10617635763906952,
+              "MAE": 200.07965232784616,
+              "RMSE": 258.16982191529837
+            },
+            "Hardness_HB": {
+              "R2": -0.05723509027784868,
+              "MAE": 378.6832452653149,
+              "RMSE": 614.1421430013291
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": -0.11628625199015197,
+              "MAE": 132.71792993977002,
+              "RMSE": 157.5819801027847
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": -0.07879587689992729,
+              "MAE": 59.61113326688831,
+              "RMSE": 83.93976008803034
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": -0.049645208341933866,
+              "MAE": 263.8785933574115,
+              "RMSE": 329.803111456655
+            },
+            "Yield_Strength_MPa": {
+              "R2": -0.038137472891150104,
+              "MAE": 191.97180719539233,
+              "RMSE": 250.10404919470312
+            },
+            "Hardness_HB": {
+              "R2": -0.1766265714743327,
+              "MAE": 414.7776536485557,
+              "RMSE": 647.8917373415863
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": -0.07345134128409248,
+              "MAE": 130.3502870417227,
+              "RMSE": 154.52898313841695
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": -0.041242053629356956,
+              "MAE": 58.713887966421716,
+              "RMSE": 82.46581105908658
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": -0.0993437753118831,
+              "MAE": 266.7572061760303,
+              "RMSE": 337.5205698886331
+            },
+            "Yield_Strength_MPa": {
+              "R2": -0.11266848734724078,
+              "MAE": 197.6551947650846,
+              "RMSE": 258.9263106704333
+            },
+            "Hardness_HB": {
+              "R2": -0.13944171712850495,
+              "MAE": 396.8036356870701,
+              "RMSE": 637.5719079638578
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": -0.08647457317914364,
+              "MAE": 129.64080505138102,
+              "RMSE": 155.46353861600124
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": -0.07778301001918564,
+              "MAE": 59.814747298801436,
+              "RMSE": 83.90034588087984
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": -0.07133698349147344,
+              "MAE": 263.2220729011528,
+              "RMSE": 333.19350996554704
+            },
+            "Yield_Strength_MPa": {
+              "R2": -0.10138430986435276,
+              "MAE": 198.57049025438505,
+              "RMSE": 257.61000842154647
+            },
+            "Hardness_HB": {
+              "R2": -0.07009707983486146,
+              "MAE": 385.60121247554264,
+              "RMSE": 617.8665797311062
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": -0.04727217177471932,
+              "MAE": 126.51046013245,
+              "RMSE": 152.63303750443626
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": -0.12846322957534317,
+              "MAE": 61.399744929403404,
+              "RMSE": 85.85029480048102
+            }
+          }
+        ],
+        "seeds": [
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "held_out_grades_per_fold": [
+          [
+            [
+              "Alumina Ceramic (Al2O3)",
+              "Glass Fiber Reinforced Polymer (GFRP)",
+              "Polycarbonate",
+              "Polypropylene"
+            ],
+            [
+              "Aluminum 6061",
+              "High Carbon Steel",
+              "Magnesium AZ31",
+              "Nickel Alloy Inconel 625"
+            ],
+            [
+              "Aluminum 7075",
+              "Carbon Fiber Reinforced Polymer (CFRP)",
+              "Medium Carbon Steel",
+              "Stainless Steel 316"
+            ],
+            [
+              "Aluminum Metal Matrix Composite",
+              "Brass",
+              "PTFE (Teflon)",
+              "Titanium Ti-6Al-4V"
+            ],
+            [
+              "Copper",
+              "Polyethylene HDPE",
+              "Stainless Steel 304",
+              "Zirconia Ceramic (ZrO2)"
+            ],
+            [
+              "Cast Iron",
+              "Low Carbon Steel",
+              "Nylon 6/6",
+              "Silicon Carbide (SiC)"
+            ]
+          ],
+          [
+            [
+              "Carbon Fiber Reinforced Polymer (CFRP)",
+              "Cast Iron",
+              "Low Carbon Steel",
+              "Nickel Alloy Inconel 625"
+            ],
+            [
+              "Glass Fiber Reinforced Polymer (GFRP)",
+              "Medium Carbon Steel",
+              "PTFE (Teflon)",
+              "Zirconia Ceramic (ZrO2)"
+            ],
+            [
+              "Aluminum 6061",
+              "High Carbon Steel",
+              "Magnesium AZ31",
+              "Polypropylene"
+            ],
+            [
+              "Aluminum Metal Matrix Composite",
+              "Copper",
+              "Stainless Steel 304",
+              "Titanium Ti-6Al-4V"
+            ],
+            [
+              "Aluminum 7075",
+              "Nylon 6/6",
+              "Silicon Carbide (SiC)",
+              "Stainless Steel 316"
+            ],
+            [
+              "Alumina Ceramic (Al2O3)",
+              "Brass",
+              "Polycarbonate",
+              "Polyethylene HDPE"
+            ]
+          ],
+          [
+            [
+              "Aluminum 6061",
+              "Aluminum 7075",
+              "Magnesium AZ31",
+              "Polypropylene"
+            ],
+            [
+              "Brass",
+              "Carbon Fiber Reinforced Polymer (CFRP)",
+              "Nylon 6/6",
+              "Polycarbonate"
+            ],
+            [
+              "Cast Iron",
+              "High Carbon Steel",
+              "Medium Carbon Steel",
+              "Stainless Steel 316"
+            ],
+            [
+              "Copper",
+              "Glass Fiber Reinforced Polymer (GFRP)",
+              "Low Carbon Steel",
+              "Zirconia Ceramic (ZrO2)"
+            ],
+            [
+              "Alumina Ceramic (Al2O3)",
+              "PTFE (Teflon)",
+              "Silicon Carbide (SiC)",
+              "Titanium Ti-6Al-4V"
+            ],
+            [
+              "Aluminum Metal Matrix Composite",
+              "Nickel Alloy Inconel 625",
+              "Polyethylene HDPE",
+              "Stainless Steel 304"
+            ]
+          ],
+          [
+            [
+              "Low Carbon Steel",
+              "Nickel Alloy Inconel 625",
+              "Polycarbonate",
+              "Stainless Steel 304"
+            ],
+            [
+              "Polyethylene HDPE",
+              "Silicon Carbide (SiC)",
+              "Stainless Steel 316",
+              "Zirconia Ceramic (ZrO2)"
+            ],
+            [
+              "Aluminum 7075",
+              "Copper",
+              "Medium Carbon Steel",
+              "Polypropylene"
+            ],
+            [
+              "Carbon Fiber Reinforced Polymer (CFRP)",
+              "Cast Iron",
+              "Glass Fiber Reinforced Polymer (GFRP)",
+              "High Carbon Steel"
+            ],
+            [
+              "Aluminum 6061",
+              "Brass",
+              "Nylon 6/6",
+              "PTFE (Teflon)"
+            ],
+            [
+              "Alumina Ceramic (Al2O3)",
+              "Aluminum Metal Matrix Composite",
+              "Magnesium AZ31",
+              "Titanium Ti-6Al-4V"
+            ]
+          ],
+          [
+            [
+              "Aluminum 6061",
+              "Aluminum Metal Matrix Composite",
+              "Brass",
+              "Medium Carbon Steel"
+            ],
+            [
+              "Nickel Alloy Inconel 625",
+              "Nylon 6/6",
+              "Polyethylene HDPE",
+              "Zirconia Ceramic (ZrO2)"
+            ],
+            [
+              "Cast Iron",
+              "High Carbon Steel",
+              "Low Carbon Steel",
+              "PTFE (Teflon)"
+            ],
+            [
+              "Alumina Ceramic (Al2O3)",
+              "Aluminum 7075",
+              "Copper",
+              "Titanium Ti-6Al-4V"
+            ],
+            [
+              "Magnesium AZ31",
+              "Polycarbonate",
+              "Polypropylene",
+              "Stainless Steel 316"
+            ],
+            [
+              "Carbon Fiber Reinforced Polymer (CFRP)",
+              "Glass Fiber Reinforced Polymer (GFRP)",
+              "Silicon Carbide (SiC)",
+              "Stainless Steel 304"
+            ]
+          ]
+        ],
+        "unseen_category_values_at_transform": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "grouped_LOGO": {
+      "RandomForest": {
+        "summary": {
+          "Tensile_Strength_MPa": {
+            "R2": {
+              "mean": 0.5885681236237879,
+              "std": 0.0
+            },
+            "MAE": {
+              "mean": 141.95478655060577,
+              "std": 0.0
+            },
+            "RMSE": {
+              "mean": 206.48212115483057,
+              "std": 0.0
+            },
+            "fold_R2": {
+              "mean": -314.8819898868662,
+              "std": 1408.3384981724114,
+              "min": -7067.685568184937,
+              "max": -0.0948159373755586,
+              "n_folds": 24
+            }
+          },
+          "Yield_Strength_MPa": {
+            "R2": {
+              "mean": 0.36324144200211506,
+              "std": 0.0
+            },
+            "MAE": {
+              "mean": 147.86124243688386,
+              "std": 0.0
+            },
+            "RMSE": {
+              "mean": 195.87575544513544,
+              "std": 0.0
+            },
+            "fold_R2": {
+              "mean": -312.13509679753935,
+              "std": 1402.2293230484047,
+              "min": -7035.873321459157,
+              "max": -0.0031856778563768007,
+              "n_folds": 24
+            }
+          },
+          "Hardness_HB": {
+            "R2": {
+              "mean": 0.6915742872000589,
+              "std": 0.0
+            },
+            "MAE": {
+              "mean": 134.9358069590712,
+              "std": 0.0
+            },
+            "RMSE": {
+              "mean": 331.7098775895926,
+              "std": 0.0
+            },
+            "fold_R2": {
+              "mean": -26.94739693499611,
+              "std": 53.32116873175274,
+              "min": -251.00820981869433,
+              "max": -0.11467216915219502,
+              "n_folds": 24
+            }
+          },
+          "Fatigue_Strength_MPa": {
+            "R2": {
+              "mean": 0.5734214954961991,
+              "std": 0.0
+            },
+            "MAE": {
+              "mean": 67.98331688978034,
+              "std": 0.0
+            },
+            "RMSE": {
+              "mean": 97.41329845019331,
+              "std": 0.0
+            },
+            "fold_R2": {
+              "mean": -38.57480882541372,
+              "std": 123.314629990186,
+              "min": -627.6346678966527,
+              "max": -0.07302883151695139,
+              "n_folds": 24
+            }
+          },
+          "Thermal_Conductivity_W_mK": {
+            "R2": {
+              "mean": 0.27894805148237667,
+              "std": 0.0
+            },
+            "MAE": {
+              "mean": 30.537565577343617,
+              "std": 0.0
+            },
+            "RMSE": {
+              "mean": 68.6248427076348,
+              "std": 0.0
+            },
+            "fold_R2": {
+              "mean": -2290.8221601495084,
+              "std": 4290.660038616844,
+              "min": -15682.900797149628,
+              "max": -0.5361982898406665,
+              "n_folds": 24
+            }
+          }
+        },
+        "per_repeat_pooled": [
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.5885681236237879,
+              "MAE": 141.95478655060577,
+              "RMSE": 206.48212115483057
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.36324144200211506,
+              "MAE": 147.86124243688386,
+              "RMSE": 195.87575544513544
+            },
+            "Hardness_HB": {
+              "R2": 0.6915742872000589,
+              "MAE": 134.9358069590712,
+              "RMSE": 331.7098775895926
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.5734214954961991,
+              "MAE": 67.98331688978034,
+              "RMSE": 97.41329845019331
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": 0.27894805148237667,
+              "MAE": 30.537565577343617,
+              "RMSE": 68.6248427076348
+            }
+          }
+        ],
+        "seeds": [
+          42
+        ],
+        "held_out_grades_per_fold": [
+          [
+            [
+              "Glass Fiber Reinforced Polymer (GFRP)"
+            ],
+            [
+              "Polycarbonate"
+            ],
+            [
+              "Alumina Ceramic (Al2O3)"
+            ],
+            [
+              "Polypropylene"
+            ],
+            [
+              "Magnesium AZ31"
+            ],
+            [
+              "High Carbon Steel"
+            ],
+            [
+              "Nickel Alloy Inconel 625"
+            ],
+            [
+              "Aluminum 6061"
+            ],
+            [
+              "Stainless Steel 316"
+            ],
+            [
+              "Carbon Fiber Reinforced Polymer (CFRP)"
+            ],
+            [
+              "Aluminum 7075"
+            ],
+            [
+              "Medium Carbon Steel"
+            ],
+            [
+              "PTFE (Teflon)"
+            ],
+            [
+              "Aluminum Metal Matrix Composite"
+            ],
+            [
+              "Brass"
+            ],
+            [
+              "Titanium Ti-6Al-4V"
+            ],
+            [
+              "Polyethylene HDPE"
+            ],
+            [
+              "Stainless Steel 304"
+            ],
+            [
+              "Zirconia Ceramic (ZrO2)"
+            ],
+            [
+              "Copper"
+            ],
+            [
+              "Low Carbon Steel"
+            ],
+            [
+              "Nylon 6/6"
+            ],
+            [
+              "Silicon Carbide (SiC)"
+            ],
+            [
+              "Cast Iron"
+            ]
+          ]
+        ],
+        "unseen_category_values_at_transform": [
+          0
+        ]
+      },
+      "GradientBoosting": {
+        "summary": {
+          "Tensile_Strength_MPa": {
+            "R2": {
+              "mean": 0.5553865478054721,
+              "std": 0.0
+            },
+            "MAE": {
+              "mean": 151.6218141920435,
+              "std": 0.0
+            },
+            "RMSE": {
+              "mean": 214.64698078173456,
+              "std": 0.0
+            },
+            "fold_R2": {
+              "mean": -83.42866081074206,
+              "std": 304.009616207174,
+              "min": -1537.896026123453,
+              "max": -0.49558518934610984,
+              "n_folds": 24
+            }
+          },
+          "Yield_Strength_MPa": {
+            "R2": {
+              "mean": 0.5092119306866916,
+              "std": 0.0
+            },
+            "MAE": {
+              "mean": 129.70112856531318,
+              "std": 0.0
+            },
+            "RMSE": {
+              "mean": 171.96508851111625,
+              "std": 0.0
+            },
+            "fold_R2": {
+              "mean": -103.10486368144774,
+              "std": 420.8707747443066,
+              "min": -2119.332922960715,
+              "max": -0.022064241866923018,
+              "n_folds": 24
+            }
+          },
+          "Hardness_HB": {
+            "R2": {
+              "mean": 0.7555505970523807,
+              "std": 0.0
+            },
+            "MAE": {
+              "mean": 124.53003726960065,
+              "std": 0.0
+            },
+            "RMSE": {
+              "mean": 295.30962759058184,
+              "std": 0.0
+            },
+            "fold_R2": {
+              "mean": -25.049665794424158,
+              "std": 37.636094191962506,
+              "min": -145.6103282709197,
+              "max": -0.26780892398406597,
+              "n_folds": 24
+            }
+          },
+          "Fatigue_Strength_MPa": {
+            "R2": {
+              "mean": 0.6479126929579293,
+              "std": 0.0
+            },
+            "MAE": {
+              "mean": 60.986585907481,
+              "std": 0.0
+            },
+            "RMSE": {
+              "mean": 88.50013836141771,
+              "std": 0.0
+            },
+            "fold_R2": {
+              "mean": -48.89480448366109,
+              "std": 178.4516150325464,
+              "min": -902.7741113884497,
+              "max": -0.20100664560163928,
+              "n_folds": 24
+            }
+          },
+          "Thermal_Conductivity_W_mK": {
+            "R2": {
+              "mean": 0.15398942350918965,
+              "std": 0.0
+            },
+            "MAE": {
+              "mean": 39.039549277789966,
+              "std": 0.0
+            },
+            "RMSE": {
+              "mean": 74.33373941408762,
+              "std": 0.0
+            },
+            "fold_R2": {
+              "mean": -47691.3524713384,
+              "std": 185265.87028262697,
+              "min": -932312.504642241,
+              "max": -0.8671461660431532,
+              "n_folds": 24
+            }
+          }
+        },
+        "per_repeat_pooled": [
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.5553865478054721,
+              "MAE": 151.6218141920435,
+              "RMSE": 214.64698078173456
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.5092119306866916,
+              "MAE": 129.70112856531318,
+              "RMSE": 171.96508851111625
+            },
+            "Hardness_HB": {
+              "R2": 0.7555505970523807,
+              "MAE": 124.53003726960065,
+              "RMSE": 295.30962759058184
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.6479126929579293,
+              "MAE": 60.986585907481,
+              "RMSE": 88.50013836141771
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": 0.15398942350918965,
+              "MAE": 39.039549277789966,
+              "RMSE": 74.33373941408762
+            }
+          }
+        ],
+        "seeds": [
+          42
+        ],
+        "held_out_grades_per_fold": [
+          [
+            [
+              "Glass Fiber Reinforced Polymer (GFRP)"
+            ],
+            [
+              "Polycarbonate"
+            ],
+            [
+              "Alumina Ceramic (Al2O3)"
+            ],
+            [
+              "Polypropylene"
+            ],
+            [
+              "Magnesium AZ31"
+            ],
+            [
+              "High Carbon Steel"
+            ],
+            [
+              "Nickel Alloy Inconel 625"
+            ],
+            [
+              "Aluminum 6061"
+            ],
+            [
+              "Stainless Steel 316"
+            ],
+            [
+              "Carbon Fiber Reinforced Polymer (CFRP)"
+            ],
+            [
+              "Aluminum 7075"
+            ],
+            [
+              "Medium Carbon Steel"
+            ],
+            [
+              "PTFE (Teflon)"
+            ],
+            [
+              "Aluminum Metal Matrix Composite"
+            ],
+            [
+              "Brass"
+            ],
+            [
+              "Titanium Ti-6Al-4V"
+            ],
+            [
+              "Polyethylene HDPE"
+            ],
+            [
+              "Stainless Steel 304"
+            ],
+            [
+              "Zirconia Ceramic (ZrO2)"
+            ],
+            [
+              "Copper"
+            ],
+            [
+              "Low Carbon Steel"
+            ],
+            [
+              "Nylon 6/6"
+            ],
+            [
+              "Silicon Carbide (SiC)"
+            ],
+            [
+              "Cast Iron"
+            ]
+          ]
+        ],
+        "unseen_category_values_at_transform": [
+          0
+        ]
+      },
+      "ANN_MLP": {
+        "summary": {
+          "Tensile_Strength_MPa": {
+            "R2": {
+              "mean": 0.3834671748348033,
+              "std": 0.0
+            },
+            "MAE": {
+              "mean": 184.106744169889,
+              "std": 0.0
+            },
+            "RMSE": {
+              "mean": 252.76188577871469,
+              "std": 0.0
+            },
+            "fold_R2": {
+              "mean": -141.0183951679872,
+              "std": 528.6706959333055,
+              "min": -2671.0145806130445,
+              "max": -0.10468270683775716,
+              "n_folds": 24
+            }
+          },
+          "Yield_Strength_MPa": {
+            "R2": {
+              "mean": 0.18279032296517606,
+              "std": 0.0
+            },
+            "MAE": {
+              "mean": 149.8977553279883,
+              "std": 0.0
+            },
+            "RMSE": {
+              "mean": 221.90139860487145,
+              "std": 0.0
+            },
+            "fold_R2": {
+              "mean": -64.4797590366778,
+              "std": 238.320449519195,
+              "min": -1200.508696202154,
+              "max": -0.10699383006097629,
+              "n_folds": 24
+            }
+          },
+          "Hardness_HB": {
+            "R2": {
+              "mean": 0.6048366959049901,
+              "std": 0.0
+            },
+            "MAE": {
+              "mean": 205.05887851679228,
+              "std": 0.0
+            },
+            "RMSE": {
+              "mean": 375.4666947172433,
+              "std": 0.0
+            },
+            "fold_R2": {
+              "mean": -1090.6139547342211,
+              "std": 4656.959054510822,
+              "min": -23401.909470281436,
+              "max": -0.34457697696126943,
+              "n_folds": 24
+            }
+          },
+          "Fatigue_Strength_MPa": {
+            "R2": {
+              "mean": 0.44146860687667644,
+              "std": 0.0
+            },
+            "MAE": {
+              "mean": 82.21275881954894,
+              "std": 0.0
+            },
+            "RMSE": {
+              "mean": 111.46603666883965,
+              "std": 0.0
+            },
+            "fold_R2": {
+              "mean": -204.20915686067804,
+              "std": 852.7962291005504,
+              "min": -4288.044352101234,
+              "max": -0.11020016661746568,
+              "n_folds": 24
+            }
+          },
+          "Thermal_Conductivity_W_mK": {
+            "R2": {
+              "mean": -0.07901873772456813,
+              "std": 0.0
+            },
+            "MAE": {
+              "mean": 49.0099860578196,
+              "std": 0.0
+            },
+            "RMSE": {
+              "mean": 83.94842990153396,
+              "std": 0.0
+            },
+            "fold_R2": {
+              "mean": -99016.94136964297,
+              "std": 338429.7627231229,
+              "min": -1702543.768263784,
+              "max": -1.3400073544942632,
+              "n_folds": 24
+            }
+          }
+        },
+        "per_repeat_pooled": [
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.3834671748348033,
+              "MAE": 184.106744169889,
+              "RMSE": 252.76188577871469
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.18279032296517606,
+              "MAE": 149.8977553279883,
+              "RMSE": 221.90139860487145
+            },
+            "Hardness_HB": {
+              "R2": 0.6048366959049901,
+              "MAE": 205.05887851679228,
+              "RMSE": 375.4666947172433
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.44146860687667644,
+              "MAE": 82.21275881954894,
+              "RMSE": 111.46603666883965
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": -0.07901873772456813,
+              "MAE": 49.0099860578196,
+              "RMSE": 83.94842990153396
+            }
+          }
+        ],
+        "seeds": [
+          42
+        ],
+        "held_out_grades_per_fold": [
+          [
+            [
+              "Glass Fiber Reinforced Polymer (GFRP)"
+            ],
+            [
+              "Polycarbonate"
+            ],
+            [
+              "Alumina Ceramic (Al2O3)"
+            ],
+            [
+              "Polypropylene"
+            ],
+            [
+              "Magnesium AZ31"
+            ],
+            [
+              "High Carbon Steel"
+            ],
+            [
+              "Nickel Alloy Inconel 625"
+            ],
+            [
+              "Aluminum 6061"
+            ],
+            [
+              "Stainless Steel 316"
+            ],
+            [
+              "Carbon Fiber Reinforced Polymer (CFRP)"
+            ],
+            [
+              "Aluminum 7075"
+            ],
+            [
+              "Medium Carbon Steel"
+            ],
+            [
+              "PTFE (Teflon)"
+            ],
+            [
+              "Aluminum Metal Matrix Composite"
+            ],
+            [
+              "Brass"
+            ],
+            [
+              "Titanium Ti-6Al-4V"
+            ],
+            [
+              "Polyethylene HDPE"
+            ],
+            [
+              "Stainless Steel 304"
+            ],
+            [
+              "Zirconia Ceramic (ZrO2)"
+            ],
+            [
+              "Copper"
+            ],
+            [
+              "Low Carbon Steel"
+            ],
+            [
+              "Nylon 6/6"
+            ],
+            [
+              "Silicon Carbide (SiC)"
+            ],
+            [
+              "Cast Iron"
+            ]
+          ]
+        ],
+        "unseen_category_values_at_transform": [
+          0
+        ]
+      },
+      "mean_baseline": {
+        "summary": {
+          "Tensile_Strength_MPa": {
+            "R2": {
+              "mean": -0.09100961143968611,
+              "std": 0.0
+            },
+            "MAE": {
+              "mean": 268.1536649128031,
+              "std": 0.0
+            },
+            "RMSE": {
+              "mean": 336.2387582392347,
+              "std": 0.0
+            },
+            "fold_R2": {
+              "mean": -2282.8836243923693,
+              "std": 4747.035845146047,
+              "min": -17949.349197318683,
+              "max": -0.010703095781862348,
+              "n_folds": 24
+            }
+          },
+          "Yield_Strength_MPa": {
+            "R2": {
+              "mean": -0.09136925746606228,
+              "std": 0.0
+            },
+            "MAE": {
+              "mean": 197.61263607550697,
+              "std": 0.0
+            },
+            "RMSE": {
+              "mean": 256.4360904899225,
+              "std": 0.0
+            },
+            "fold_R2": {
+              "mean": -1292.286390106541,
+              "std": 2833.0964712712425,
+              "min": -10394.151759271323,
+              "max": -0.02050381651934363,
+              "n_folds": 24
+            }
+          },
+          "Hardness_HB": {
+            "R2": {
+              "mean": -0.08989487562959719,
+              "std": 0.0
+            },
+            "MAE": {
+              "mean": 387.722919642702,
+              "std": 0.0
+            },
+            "RMSE": {
+              "mean": 623.555940214596,
+              "std": 0.0
+            },
+            "fold_R2": {
+              "mean": -1474.2799024050785,
+              "std": 2000.5009162130993,
+              "min": -5942.958691862217,
+              "max": -0.22282612298955473,
+              "n_folds": 24
+            }
+          },
+          "Fatigue_Strength_MPa": {
+            "R2": {
+              "mean": -0.09121210323953077,
+              "std": 0.0
+            },
+            "MAE": {
+              "mean": 130.51751006861815,
+              "std": 0.0
+            },
+            "RMSE": {
+              "mean": 155.80211628136914,
+              "std": 0.0
+            },
+            "fold_R2": {
+              "mean": -1232.7872379313549,
+              "std": 2958.7371965527595,
+              "min": -11573.60452501648,
+              "max": -0.21828256464603824,
+              "n_folds": 24
+            }
+          },
+          "Thermal_Conductivity_W_mK": {
+            "R2": {
+              "mean": -0.07579268281059903,
+              "std": 0.0
+            },
+            "MAE": {
+              "mean": 59.595311812300686,
+              "std": 0.0
+            },
+            "RMSE": {
+              "mean": 83.82284126952793,
+              "std": 0.0
+            },
+            "fold_R2": {
+              "mean": -3302622.439902255,
+              "std": 8825500.645397415,
+              "min": -38034376.13742243,
+              "max": -2.3106463118602782,
+              "n_folds": 24
+            }
+          }
+        },
+        "per_repeat_pooled": [
+          {
+            "Tensile_Strength_MPa": {
+              "R2": -0.09100961143968611,
+              "MAE": 268.1536649128031,
+              "RMSE": 336.2387582392347
+            },
+            "Yield_Strength_MPa": {
+              "R2": -0.09136925746606228,
+              "MAE": 197.61263607550697,
+              "RMSE": 256.4360904899225
+            },
+            "Hardness_HB": {
+              "R2": -0.08989487562959719,
+              "MAE": 387.722919642702,
+              "RMSE": 623.555940214596
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": -0.09121210323953077,
+              "MAE": 130.51751006861815,
+              "RMSE": 155.80211628136914
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": -0.07579268281059903,
+              "MAE": 59.595311812300686,
+              "RMSE": 83.82284126952793
+            }
+          }
+        ],
+        "seeds": [
+          42
+        ],
+        "held_out_grades_per_fold": [
+          [
+            [
+              "Glass Fiber Reinforced Polymer (GFRP)"
+            ],
+            [
+              "Polycarbonate"
+            ],
+            [
+              "Alumina Ceramic (Al2O3)"
+            ],
+            [
+              "Polypropylene"
+            ],
+            [
+              "Magnesium AZ31"
+            ],
+            [
+              "High Carbon Steel"
+            ],
+            [
+              "Nickel Alloy Inconel 625"
+            ],
+            [
+              "Aluminum 6061"
+            ],
+            [
+              "Stainless Steel 316"
+            ],
+            [
+              "Carbon Fiber Reinforced Polymer (CFRP)"
+            ],
+            [
+              "Aluminum 7075"
+            ],
+            [
+              "Medium Carbon Steel"
+            ],
+            [
+              "PTFE (Teflon)"
+            ],
+            [
+              "Aluminum Metal Matrix Composite"
+            ],
+            [
+              "Brass"
+            ],
+            [
+              "Titanium Ti-6Al-4V"
+            ],
+            [
+              "Polyethylene HDPE"
+            ],
+            [
+              "Stainless Steel 304"
+            ],
+            [
+              "Zirconia Ceramic (ZrO2)"
+            ],
+            [
+              "Copper"
+            ],
+            [
+              "Low Carbon Steel"
+            ],
+            [
+              "Nylon 6/6"
+            ],
+            [
+              "Silicon Carbide (SiC)"
+            ],
+            [
+              "Cast Iron"
+            ]
+          ]
+        ],
+        "unseen_category_values_at_transform": [
+          0
+        ]
+      }
+    },
+    "random_6fold": {
+      "RandomForest": {
+        "summary": {
+          "Tensile_Strength_MPa": {
+            "R2": {
+              "mean": 0.9407873296578073,
+              "std": 0.0023402595202817403
+            },
+            "MAE": {
+              "mean": 46.662370242957216,
+              "std": 0.44671267268092746
+            },
+            "RMSE": {
+              "mean": 78.31687459714779,
+              "std": 1.5538321031798048
+            },
+            "fold_R2": {
+              "mean": 0.9403936550915816,
+              "std": 0.014987600702969445,
+              "min": 0.9136228831388759,
+              "max": 0.9653027863798963,
+              "n_folds": 30
+            }
+          },
+          "Yield_Strength_MPa": {
+            "R2": {
+              "mean": 0.9196052542645947,
+              "std": 0.002949244334283597
+            },
+            "MAE": {
+              "mean": 44.69015774987938,
+              "std": 0.5113446916665932
+            },
+            "RMSE": {
+              "mean": 69.58792995780871,
+              "std": 1.277798138845215
+            },
+            "fold_R2": {
+              "mean": 0.9187086809189196,
+              "std": 0.012217810298253622,
+              "min": 0.8972622643069924,
+              "max": 0.9405908085449076,
+              "n_folds": 30
+            }
+          },
+          "Hardness_HB": {
+            "R2": {
+              "mean": 0.9954472887830459,
+              "std": 0.00021341356902105393
+            },
+            "MAE": {
+              "mean": 23.46067470632009,
+              "std": 0.30023948043713145
+            },
+            "RMSE": {
+              "mean": 40.290346164260754,
+              "std": 0.9360257624177589
+            },
+            "fold_R2": {
+              "mean": 0.9952589827299592,
+              "std": 0.001310492049471094,
+              "min": 0.9918234314709311,
+              "max": 0.9974539675958007,
+              "n_folds": 30
+            }
+          },
+          "Fatigue_Strength_MPa": {
+            "R2": {
+              "mean": 0.9342473231009258,
+              "std": 0.0014750796289248803
+            },
+            "MAE": {
+              "mean": 24.537723926536607,
+              "std": 0.16453250730977154
+            },
+            "RMSE": {
+              "mean": 38.24263277455422,
+              "std": 0.43195090794035923
+            },
+            "fold_R2": {
+              "mean": 0.9340579686851344,
+              "std": 0.010496043419296585,
+              "min": 0.9151494297596361,
+              "max": 0.9528988969854862,
+              "n_folds": 30
+            }
+          },
+          "Thermal_Conductivity_W_mK": {
+            "R2": {
+              "mean": 0.994463906066885,
+              "std": 7.95809006579564e-05
+            },
+            "MAE": {
+              "mean": 2.9877308884561544,
+              "std": 0.031619171138456005
+            },
+            "RMSE": {
+              "mean": 6.012962964209651,
+              "std": 0.043340037054610425
+            },
+            "fold_R2": {
+              "mean": 0.9941847261178499,
+              "std": 0.00177512916061112,
+              "min": 0.9885333978729385,
+              "max": 0.996391811765277,
+              "n_folds": 30
+            }
+          }
+        },
+        "per_repeat_pooled": [
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.9393311883270709,
+              "MAE": 46.78789433904263,
+              "RMSE": 79.28960038485376
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.9155618870651014,
+              "MAE": 45.455446230026375,
+              "RMSE": 71.32841089728375
+            },
+            "Hardness_HB": {
+              "R2": 0.9953817635316954,
+              "MAE": 23.469439105865707,
+              "RMSE": 40.59020069854287
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.9333012466927154,
+              "MAE": 24.686973542676206,
+              "RMSE": 38.51923235154322
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": 0.9946073329152418,
+              "MAE": 2.9320474472640288,
+              "RMSE": 5.934715297571388
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.9419313755014664,
+              "MAE": 46.829568013034724,
+              "RMSE": 77.57186879315827
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.9189287429192095,
+              "MAE": 44.637842139354134,
+              "RMSE": 69.89188324657778
+            },
+            "Hardness_HB": {
+              "R2": 0.9955885012159539,
+              "MAE": 23.35194085824677,
+              "RMSE": 39.67127855160495
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.9337780969374507,
+              "MAE": 24.51029752469639,
+              "RMSE": 38.38129234654031
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": 0.9944585732363832,
+              "MAE": 3.0023973259762435,
+              "RMSE": 6.016014628130011
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.9376794729968095,
+              "MAE": 47.21539530101611,
+              "RMSE": 80.36168668229146
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.9176827208303332,
+              "MAE": 44.98190839887481,
+              "RMSE": 70.4269357481895
+            },
+            "Hardness_HB": {
+              "R2": 0.9950662576278798,
+              "MAE": 24.032679056454153,
+              "RMSE": 41.95380443850953
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.9370716419800612,
+              "MAE": 24.236155227632203,
+              "RMSE": 37.41467397816699
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": 0.9944331389586495,
+              "MAE": 2.987582542958937,
+              "RMSE": 6.0298051029314355
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.9445525521004104,
+              "MAE": 45.85833472745211,
+              "RMSE": 75.80088314569335
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.923607184702816,
+              "MAE": 43.93371876618104,
+              "RMSE": 67.84526557742772
+            },
+            "Hardness_HB": {
+              "R2": 0.9955235080553052,
+              "MAE": 23.235178969018303,
+              "RMSE": 39.96244201825198
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.9341731423174271,
+              "MAE": 24.576463633550578,
+              "RMSE": 38.26663970224209
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": 0.9943635534745617,
+              "MAE": 3.028756103396464,
+              "RMSE": 6.067374195426203
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.9404420593632794,
+              "MAE": 46.6206588342405,
+              "RMSE": 78.56033397974204
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.9222457358055132,
+              "MAE": 44.44187321496056,
+              "RMSE": 68.44715431956476
+            },
+            "Hardness_HB": {
+              "R2": 0.9956764134843948,
+              "MAE": 23.214135542015516,
+              "RMSE": 39.274005114394434
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.9329124875769743,
+              "MAE": 24.67872970412766,
+              "RMSE": 38.63132549427848
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": 0.9944569317495889,
+              "MAE": 2.9878710226850975,
+              "RMSE": 6.016905596989212
+            }
+          }
+        ],
+        "seeds": [
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "held_out_grades_per_fold": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "unseen_category_values_at_transform": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "GradientBoosting": {
+        "summary": {
+          "Tensile_Strength_MPa": {
+            "R2": {
+              "mean": 0.9332303810940497,
+              "std": 0.004610440376779517
+            },
+            "MAE": {
+              "mean": 50.77310153030077,
+              "std": 1.264067745731843
+            },
+            "RMSE": {
+              "mean": 83.13209594332687,
+              "std": 2.8451773895980375
+            },
+            "fold_R2": {
+              "mean": 0.9329345903812837,
+              "std": 0.016154238614686536,
+              "min": 0.8778130573702972,
+              "max": 0.9635346108632072,
+              "n_folds": 30
+            }
+          },
+          "Yield_Strength_MPa": {
+            "R2": {
+              "mean": 0.9192927008838769,
+              "std": 0.00254467014916706
+            },
+            "MAE": {
+              "mean": 46.314927723358075,
+              "std": 0.5724901521916884
+            },
+            "RMSE": {
+              "mean": 69.72619426004184,
+              "std": 1.0969136046511785
+            },
+            "fold_R2": {
+              "mean": 0.9183576912025218,
+              "std": 0.01254054235195238,
+              "min": 0.8887047659248449,
+              "max": 0.9471982672212167,
+              "n_folds": 30
+            }
+          },
+          "Hardness_HB": {
+            "R2": {
+              "mean": 0.9950575873518422,
+              "std": 0.00013998294097849155
+            },
+            "MAE": {
+              "mean": 24.45377030044964,
+              "std": 0.17910941883182235
+            },
+            "RMSE": {
+              "mean": 41.986375170226914,
+              "std": 0.599286179788061
+            },
+            "fold_R2": {
+              "mean": 0.9948189619065667,
+              "std": 0.0012677064968907319,
+              "min": 0.9904108102095378,
+              "max": 0.9970369658231124,
+              "n_folds": 30
+            }
+          },
+          "Fatigue_Strength_MPa": {
+            "R2": {
+              "mean": 0.9271529988699128,
+              "std": 0.0023872358713348057
+            },
+            "MAE": {
+              "mean": 26.007711146514048,
+              "std": 0.377176293854155
+            },
+            "RMSE": {
+              "mean": 40.250012942480026,
+              "std": 0.6611387541425645
+            },
+            "fold_R2": {
+              "mean": 0.9267654690911635,
+              "std": 0.011945819165062297,
+              "min": 0.9034221756326799,
+              "max": 0.9494517441898301,
+              "n_folds": 30
+            }
+          },
+          "Thermal_Conductivity_W_mK": {
+            "R2": {
+              "mean": 0.9922884634298429,
+              "std": 0.00036593655509805165
+            },
+            "MAE": {
+              "mean": 3.5466006903861946,
+              "std": 0.04165337991520306
+            },
+            "RMSE": {
+              "mean": 7.094919021756668,
+              "std": 0.16757456174903396
+            },
+            "fold_R2": {
+              "mean": 0.9918402255801799,
+              "std": 0.0031761731084057497,
+              "min": 0.9826983988766886,
+              "max": 0.996318347346333,
+              "n_folds": 30
+            }
+          }
+        },
+        "per_repeat_pooled": [
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.9317574418097405,
+              "MAE": 51.5235067649913,
+              "RMSE": 84.09324940975466
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.915933031084158,
+              "MAE": 47.122189872350575,
+              "RMSE": 71.17147780964909
+            },
+            "Hardness_HB": {
+              "R2": 0.9950699505974262,
+              "MAE": 24.541531316339185,
+              "RMSE": 41.938100018430426
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.9277962893671503,
+              "MAE": 25.862942240770597,
+              "RMSE": 40.077306302817895
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": 0.9920793692359087,
+              "MAE": 3.527658630506031,
+              "RMSE": 7.1924685037596205
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.9376197219811402,
+              "MAE": 49.58854411059926,
+              "RMSE": 80.40020161672368
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.9213656030670775,
+              "MAE": 45.93638114901347,
+              "RMSE": 68.83345507353167
+            },
+            "Hardness_HB": {
+              "R2": 0.9949521031541623,
+              "MAE": 24.659623254468382,
+              "RMSE": 42.43638210634708
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.9309541305756717,
+              "MAE": 25.42015664032125,
+              "RMSE": 39.191114740120575
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": 0.9926797999428341,
+              "MAE": 3.499763766174597,
+              "RMSE": 6.91448055704802
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.925348969742881,
+              "MAE": 52.64219495338148,
+              "RMSE": 87.95314789088445
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.9165715557129771,
+              "MAE": 46.67112216858756,
+              "RMSE": 70.9006736853506
+            },
+            "Hardness_HB": {
+              "R2": 0.9950178439124109,
+              "MAE": 24.263967714629697,
+              "RMSE": 42.15914360263631
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.9239433673898979,
+              "MAE": 26.53840034785744,
+              "RMSE": 41.13270888734976
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": 0.9926386356335939,
+              "MAE": 3.54191061243658,
+              "RMSE": 6.933894697986581
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.9379935254612065,
+              "MAE": 49.18960157295889,
+              "RMSE": 80.15894721116862
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.9221200990542654,
+              "MAE": 45.47034505823006,
+              "RMSE": 68.5024310763793
+            },
+            "Hardness_HB": {
+              "R2": 0.9949287116640254,
+              "MAE": 24.58748527221482,
+              "RMSE": 42.534591612009834
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.9276687324323073,
+              "MAE": 25.961606089515335,
+              "RMSE": 40.11269148238346
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": 0.9923450021824497,
+              "MAE": 3.539305349516496,
+              "RMSE": 7.070833653031942
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.9334322464752802,
+              "MAE": 50.9216602495729,
+              "RMSE": 83.05493358810298
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.9204732155009068,
+              "MAE": 46.374600368608704,
+              "RMSE": 69.22293365529858
+            },
+            "Hardness_HB": {
+              "R2": 0.9953193274311868,
+              "MAE": 24.21624394459611,
+              "RMSE": 40.86365851171094
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.925402474584536,
+              "MAE": 26.25545041410564,
+              "RMSE": 40.73624329972845
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": 0.991699510154428,
+              "MAE": 3.6243650932972695,
+              "RMSE": 7.362917696957173
+            }
+          }
+        ],
+        "seeds": [
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "held_out_grades_per_fold": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "unseen_category_values_at_transform": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "ANN_MLP": {
+        "summary": {
+          "Tensile_Strength_MPa": {
+            "R2": {
+              "mean": 0.9277585513898223,
+              "std": 0.0033558324866897514
+            },
+            "MAE": {
+              "mean": 53.33034606325663,
+              "std": 0.6537582155911433
+            },
+            "RMSE": {
+              "mean": 86.49918333408814,
+              "std": 1.9882689565908302
+            },
+            "fold_R2": {
+              "mean": 0.9275874902651188,
+              "std": 0.017780425358268827,
+              "min": 0.8603962687771098,
+              "max": 0.9534370051460543,
+              "n_folds": 30
+            }
+          },
+          "Yield_Strength_MPa": {
+            "R2": {
+              "mean": 0.9105230411711143,
+              "std": 0.0012411431530962957
+            },
+            "MAE": {
+              "mean": 46.82571090371846,
+              "std": 0.2067215276558007
+            },
+            "RMSE": {
+              "mean": 73.42405966471156,
+              "std": 0.5106564356831332
+            },
+            "fold_R2": {
+              "mean": 0.9097690456096921,
+              "std": 0.013781013463593719,
+              "min": 0.8736041835409926,
+              "max": 0.9360352431705244,
+              "n_folds": 30
+            }
+          },
+          "Hardness_HB": {
+            "R2": {
+              "mean": 0.9935824370310172,
+              "std": 0.00013930002518118304
+            },
+            "MAE": {
+              "mean": 30.120292773337315,
+              "std": 0.7344596813093387
+            },
+            "RMSE": {
+              "mean": 47.84569077901081,
+              "std": 0.5170301636935177
+            },
+            "fold_R2": {
+              "mean": 0.9933774251547439,
+              "std": 0.00166456325461994,
+              "min": 0.9896861366841253,
+              "max": 0.9962332741609121,
+              "n_folds": 30
+            }
+          },
+          "Fatigue_Strength_MPa": {
+            "R2": {
+              "mean": 0.9201659056946102,
+              "std": 0.0027849171610955835
+            },
+            "MAE": {
+              "mean": 26.669794538820536,
+              "std": 0.51588038781325
+            },
+            "RMSE": {
+              "mean": 42.1355107337492,
+              "std": 0.7273938240387976
+            },
+            "fold_R2": {
+              "mean": 0.9202487056076042,
+              "std": 0.015107704790142595,
+              "min": 0.8925050438333949,
+              "max": 0.9451245857324413,
+              "n_folds": 30
+            }
+          },
+          "Thermal_Conductivity_W_mK": {
+            "R2": {
+              "mean": 0.9921447388724159,
+              "std": 0.0003038772868745061
+            },
+            "MAE": {
+              "mean": 4.590741146736244,
+              "std": 0.1061405794221563
+            },
+            "RMSE": {
+              "mean": 7.161391756178375,
+              "std": 0.1382967456450481
+            },
+            "fold_R2": {
+              "mean": 0.9917782277880396,
+              "std": 0.0024419775567715313,
+              "min": 0.9863649633140877,
+              "max": 0.9955839360065425,
+              "n_folds": 30
+            }
+          }
+        },
+        "per_repeat_pooled": [
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.9279128178465074,
+              "MAE": 53.43982749945056,
+              "RMSE": 86.42960129511842
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.9103982958052842,
+              "MAE": 46.99045785534657,
+              "RMSE": 73.4770013470016
+            },
+            "Hardness_HB": {
+              "R2": 0.9936710647779665,
+              "MAE": 28.68129239148972,
+              "RMSE": 47.51693733646597
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.9147919452439942,
+              "MAE": 27.63472811093113,
+              "RMSE": 43.537059228500766
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": 0.9924452956671026,
+              "MAE": 4.574469615261065,
+              "RMSE": 7.024360962830959
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.9279822691027693,
+              "MAE": 54.201002902335574,
+              "RMSE": 86.38795664558506
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.9127616225464327,
+              "MAE": 46.54781216977396,
+              "RMSE": 72.50151453269758
+            },
+            "Hardness_HB": {
+              "R2": 0.9935130323910113,
+              "MAE": 30.416153559958676,
+              "RMSE": 48.10652429624722
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.9205753919236419,
+              "MAE": 26.66827276655382,
+              "RMSE": 42.0335727485186
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": 0.9924713213222791,
+              "MAE": 4.462270669163108,
+              "RMSE": 7.012251202715742
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.9215467735441967,
+              "MAE": 53.81375927901607,
+              "RMSE": 90.16518732856944
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.9089911046011632,
+              "MAE": 47.11473989075564,
+              "RMSE": 74.05173030719078
+            },
+            "Hardness_HB": {
+              "R2": 0.9937000803995772,
+              "MAE": 30.62231630505681,
+              "RMSE": 47.407889187545116
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.9219051533609304,
+              "MAE": 26.21031836316597,
+              "RMSE": 41.68021528333358
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": 0.9917849817114767,
+              "MAE": 4.756200438630669,
+              "RMSE": 7.324910994902759
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.9312373433730341,
+              "MAE": 52.42209130293101,
+              "RMSE": 84.41309198143519
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.9105142620725571,
+              "MAE": 46.666024358303595,
+              "RMSE": 73.42943745047799
+            },
+            "Hardness_HB": {
+              "R2": 0.9933391546793571,
+              "MAE": 30.239161832308287,
+              "RMSE": 48.74698836600635
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.9226461774485686,
+              "MAE": 26.242512942873716,
+              "RMSE": 41.481996949050405
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": 0.9922341450513854,
+              "MAE": 4.503025196422981,
+              "RMSE": 7.121848352441456
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": 0.9301135530826037,
+              "MAE": 52.775049332549955,
+              "RMSE": 85.10007941973257
+            },
+            "Yield_Strength_MPa": {
+              "R2": 0.9099499208301338,
+              "MAE": 46.80952024441254,
+              "RMSE": 73.66061468618986
+            },
+            "Hardness_HB": {
+              "R2": 0.9936888529071743,
+              "MAE": 30.642539777873083,
+              "RMSE": 47.45011470878935
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": 0.9209108604959156,
+              "MAE": 26.593140510578042,
+              "RMSE": 41.94470945934264
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": 0.9917879506098356,
+              "MAE": 4.6577398142034,
+              "RMSE": 7.323587268000958
+            }
+          }
+        ],
+        "seeds": [
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "held_out_grades_per_fold": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "unseen_category_values_at_transform": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "mean_baseline": {
+        "summary": {
+          "Tensile_Strength_MPa": {
+            "R2": {
+              "mean": -0.0019865529772298274,
+              "std": 0.0005993501180666282
+            },
+            "MAE": {
+              "mean": 257.09611216590235,
+              "std": 0.07836370646158762
+            },
+            "RMSE": {
+              "mean": 322.2288430439542,
+              "std": 0.09636666201998188
+            },
+            "fold_R2": {
+              "mean": -0.006659405254438311,
+              "std": 0.007439083830980578,
+              "min": -0.039445547967869254,
+              "max": -6.39349129121225e-05,
+              "n_folds": 30
+            }
+          },
+          "Yield_Strength_MPa": {
+            "R2": {
+              "mean": -0.0031915354037459044,
+              "std": 0.001137385671487368
+            },
+            "MAE": {
+              "mean": 189.61248350776282,
+              "std": 0.1733087894495028
+            },
+            "RMSE": {
+              "mean": 245.85845544678278,
+              "std": 0.13935883334117538
+            },
+            "fold_R2": {
+              "mean": -0.010578068390917787,
+              "std": 0.011098829347067995,
+              "min": -0.048670959637142186,
+              "max": -3.451508978913331e-05,
+              "n_folds": 30
+            }
+          },
+          "Hardness_HB": {
+            "R2": {
+              "mean": -0.002755465453485684,
+              "std": 0.0013217595777781665
+            },
+            "MAE": {
+              "mean": 371.96927815511816,
+              "std": 0.3018408070033331
+            },
+            "RMSE": {
+              "mean": 598.1092790010218,
+              "std": 0.3941702460088596
+            },
+            "fold_R2": {
+              "mean": -0.009855381331933488,
+              "std": 0.012486638664652897,
+              "min": -0.0443858010139746,
+              "max": -6.754963947086523e-06,
+              "n_folds": 30
+            }
+          },
+          "Fatigue_Strength_MPa": {
+            "R2": {
+              "mean": -0.0020517010722469033,
+              "std": 0.0005515032069017657
+            },
+            "MAE": {
+              "mean": 125.07312871692561,
+              "std": 0.029969390875999695
+            },
+            "RMSE": {
+              "mean": 149.30137714969163,
+              "std": 0.04108423315659366
+            },
+            "fold_R2": {
+              "mean": -0.006690239231582466,
+              "std": 0.006325705156173543,
+              "min": -0.02997804187337194,
+              "max": -3.9229558841835654e-05,
+              "n_folds": 30
+            }
+          },
+          "Thermal_Conductivity_W_mK": {
+            "R2": {
+              "mean": -0.0019864461207479422,
+              "std": 0.0012479614476189722
+            },
+            "MAE": {
+              "mean": 57.246228822233924,
+              "std": 0.02335654784268201
+            },
+            "RMSE": {
+              "mean": 80.89634944242148,
+              "std": 0.05035632997748101
+            },
+            "fold_R2": {
+              "mean": -0.007169937601201127,
+              "std": 0.00998690615792982,
+              "min": -0.04585862083154457,
+              "max": -6.214531889092711e-08,
+              "n_folds": 30
+            }
+          }
+        },
+        "per_repeat_pooled": [
+          {
+            "Tensile_Strength_MPa": {
+              "R2": -0.0020690786000086003,
+              "MAE": 257.0738869907675,
+              "RMSE": 322.2421268881696
+            },
+            "Yield_Strength_MPa": {
+              "R2": -0.0026126819787553046,
+              "MAE": 189.5281254536347,
+              "RMSE": 245.78755307268972
+            },
+            "Hardness_HB": {
+              "R2": -0.0022477089796522076,
+              "MAE": 371.8389335126857,
+              "RMSE": 597.9579600081689
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": -0.0018296852789638773,
+              "MAE": 125.10947757405121,
+              "RMSE": 149.28484218820472
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": -0.001157015072163592,
+              "MAE": 57.23423082743889,
+              "RMSE": 80.8628757160055
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": -0.002127151809068639,
+              "MAE": 257.1070913789976,
+              "RMSE": 322.25146425007455
+            },
+            "Yield_Strength_MPa": {
+              "R2": -0.004368885809327594,
+              "MAE": 189.69266637647866,
+              "RMSE": 246.0027229939937
+            },
+            "Hardness_HB": {
+              "R2": -0.0046825945080255504,
+              "MAE": 372.4274834840411,
+              "RMSE": 598.6838663669556
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": -0.0027279334027046076,
+              "MAE": 125.03656888194128,
+              "RMSE": 149.35175215664773
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": -0.001760056826231926,
+              "MAE": 57.26868855619946,
+              "RMSE": 80.887225717428
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": -0.0012205524856674366,
+              "MAE": 256.98645395280414,
+              "RMSE": 322.1056648549092
+            },
+            "Yield_Strength_MPa": {
+              "R2": -0.0020463042493892303,
+              "MAE": 189.4289339537254,
+              "RMSE": 245.71812034753546
+            },
+            "Hardness_HB": {
+              "R2": -0.0037929111556067596,
+              "MAE": 372.1878563589464,
+              "RMSE": 598.4187293762849
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": -0.001486724361692282,
+              "MAE": 125.04106685407974,
+              "RMSE": 149.25928732109534
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": -0.0010888425439652405,
+              "MAE": 57.21039341290473,
+              "RMSE": 80.86012254120925
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": -0.002977508320505695,
+              "MAE": 257.2298991613912,
+              "RMSE": 322.3881587420106
+            },
+            "Yield_Strength_MPa": {
+              "R2": -0.004746696553278085,
+              "MAE": 189.91289294365228,
+              "RMSE": 246.0489877350987
+            },
+            "Hardness_HB": {
+              "R2": -0.0009485551213199717,
+              "MAE": 371.5705131943425,
+              "RMSE": 597.5702857387128
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": -0.0026939649495711926,
+              "MAE": 125.10118633323833,
+              "RMSE": 149.34922241214244
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": -0.004435266468385546,
+              "MAE": 57.27429684673869,
+              "RMSE": 80.99515875448617
+            }
+          },
+          {
+            "Tensile_Strength_MPa": {
+              "R2": -0.0015384736708987656,
+              "MAE": 257.08322934555116,
+              "RMSE": 322.15680048460706
+            },
+            "Yield_Strength_MPa": {
+              "R2": -0.002183108427979308,
+              "MAE": 189.4997988113231,
+              "RMSE": 245.73489308459622
+            },
+            "Hardness_HB": {
+              "R2": -0.0021055575028239293,
+              "MAE": 371.82160422557513,
+              "RMSE": 597.9155535149864
+            },
+            "Fatigue_Strength_MPa": {
+              "R2": -0.001520197368302556,
+              "MAE": 125.07734394131754,
+              "RMSE": 149.26178167036792
+            },
+            "Thermal_Conductivity_W_mK": {
+              "R2": -0.001491049692993407,
+              "MAE": 57.243534467887876,
+              "RMSE": 80.87636448297847
+            }
+          }
+        ],
+        "seeds": [
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "held_out_grades_per_fold": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "unseen_category_values_at_transform": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

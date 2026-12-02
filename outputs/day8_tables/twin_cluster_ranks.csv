@@ -1,0 +1,8 @@
+cluster,grade,category,General Engineering,Automotive,Aerospace,Biomedical,Marine,Manufacturing
+A,High Carbon Steel,Ferrous Metal,1 (0.703),6 (0.548),3 (0.705),3 (0.685),3 (0.726),1 (0.813)
+A,Low Carbon Steel,Ferrous Metal,6 (0.509),17 (0.437),12 (0.409),9 (0.471),10 (0.466),4 (0.767)
+A,Medium Carbon Steel,Ferrous Metal,4 (0.614),14 (0.499),5 (0.577),4 (0.601),4 (0.618),2 (0.799)
+B,Polyethylene HDPE,Polymer,18 (0.409),9 (0.514),19 (0.282),17 (0.373),19 (0.333),12 (0.704)
+B,Polypropylene,Polymer,19 (0.403),10 (0.513),21 (0.280),20 (0.355),20 (0.326),13 (0.701)
+C,Stainless Steel 304,Alloy,8 (0.506),21 (0.412),8 (0.464),8 (0.482),8 (0.499),5 (0.745)
+C,Stainless Steel 316,Alloy,7 (0.506),20 (0.413),7 (0.466),7 (0.486),7 (0.502),6 (0.741)

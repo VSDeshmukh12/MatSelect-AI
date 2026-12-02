@@ -1,0 +1,25 @@
+grade,category,best_rank,worst_rank,profiles_close_to_next,profiles_order_unstable,profiles_in_top5
+High Carbon Steel,Ferrous Metal,1,6,1,0,5
+Titanium Ti-6Al-4V,Alloy,1,22,1,1,5
+Carbon Fiber Reinforced Polymer (CFRP),Composite,1,23,2,2,5
+Aluminum 7075,Non-Ferrous Metal,3,9,2,0,3
+Medium Carbon Steel,Ferrous Metal,2,14,0,0,5
+Stainless Steel 316,Alloy,6,20,6,6,0
+Glass Fiber Reinforced Polymer (GFRP),Composite,4,14,5,2,1
+Low Carbon Steel,Ferrous Metal,4,17,1,1,1
+Stainless Steel 304,Alloy,5,21,4,3,1
+Magnesium AZ31,Non-Ferrous Metal,5,15,3,2,1
+Nickel Alloy Inconel 625,Alloy,4,24,0,0,3
+Aluminum Metal Matrix Composite,Composite,8,17,2,2,0
+Aluminum 6061,Non-Ferrous Metal,7,16,1,1,0
+Zirconia Ceramic (ZrO2),Ceramic,6,21,3,3,0
+Brass,Alloy,9,23,3,1,0
+Cast Iron,Ferrous Metal,7,19,3,2,0
+Silicon Carbide (SiC),Ceramic,12,20,2,1,0
+Polyethylene HDPE,Polymer,9,19,6,2,0
+Polypropylene,Polymer,10,21,5,1,0
+Nylon 6/6,Polymer,11,21,6,3,0
+Alumina Ceramic (Al2O3),Ceramic,16,24,2,2,0
+Polycarbonate,Polymer,13,23,4,1,0
+Copper,Non-Ferrous Metal,16,24,2,0,0
+PTFE (Teflon),Polymer,15,24,1,1,0

@@ -1,0 +1,194 @@
+{
+  "grouped_6fold": {
+    "42": [
+      [
+        "Alumina Ceramic (Al2O3)",
+        "Glass Fiber Reinforced Polymer (GFRP)",
+        "Polycarbonate",
+        "Polypropylene"
+      ],
+      [
+        "Aluminum 6061",
+        "High Carbon Steel",
+        "Magnesium AZ31",
+        "Nickel Alloy Inconel 625"
+      ],
+      [
+        "Aluminum 7075",
+        "Carbon Fiber Reinforced Polymer (CFRP)",
+        "Medium Carbon Steel",
+        "Stainless Steel 316"
+      ],
+      [
+        "Aluminum Metal Matrix Composite",
+        "Brass",
+        "PTFE (Teflon)",
+        "Titanium Ti-6Al-4V"
+      ],
+      [
+        "Copper",
+        "Polyethylene HDPE",
+        "Stainless Steel 304",
+        "Zirconia Ceramic (ZrO2)"
+      ],
+      [
+        "Cast Iron",
+        "Low Carbon Steel",
+        "Nylon 6/6",
+        "Silicon Carbide (SiC)"
+      ]
+    ],
+    "43": [
+      [
+        "Carbon Fiber Reinforced Polymer (CFRP)",
+        "Cast Iron",
+        "Low Carbon Steel",
+        "Nickel Alloy Inconel 625"
+      ],
+      [
+        "Glass Fiber Reinforced Polymer (GFRP)",
+        "Medium Carbon Steel",
+        "PTFE (Teflon)",
+        "Zirconia Ceramic (ZrO2)"
+      ],
+      [
+        "Aluminum 6061",
+        "High Carbon Steel",
+        "Magnesium AZ31",
+        "Polypropylene"
+      ],
+      [
+        "Aluminum Metal Matrix Composite",
+        "Copper",
+        "Stainless Steel 304",
+        "Titanium Ti-6Al-4V"
+      ],
+      [
+        "Aluminum 7075",
+        "Nylon 6/6",
+        "Silicon Carbide (SiC)",
+        "Stainless Steel 316"
+      ],
+      [
+        "Alumina Ceramic (Al2O3)",
+        "Brass",
+        "Polycarbonate",
+        "Polyethylene HDPE"
+      ]
+    ],
+    "44": [
+      [
+        "Aluminum 6061",
+        "Aluminum 7075",
+        "Magnesium AZ31",
+        "Polypropylene"
+      ],
+      [
+        "Brass",
+        "Carbon Fiber Reinforced Polymer (CFRP)",
+        "Nylon 6/6",
+        "Polycarbonate"
+      ],
+      [
+        "Cast Iron",
+        "High Carbon Steel",
+        "Medium Carbon Steel",
+        "Stainless Steel 316"
+      ],
+      [
+        "Copper",
+        "Glass Fiber Reinforced Polymer (GFRP)",
+        "Low Carbon Steel",
+        "Zirconia Ceramic (ZrO2)"
+      ],
+      [
+        "Alumina Ceramic (Al2O3)",
+        "PTFE (Teflon)",
+        "Silicon Carbide (SiC)",
+        "Titanium Ti-6Al-4V"
+      ],
+      [
+        "Aluminum Metal Matrix Composite",
+        "Nickel Alloy Inconel 625",
+        "Polyethylene HDPE",
+        "Stainless Steel 304"
+      ]
+    ],
+    "45": [
+      [
+        "Low Carbon Steel",
+        "Nickel Alloy Inconel 625",
+        "Polycarbonate",
+        "Stainless Steel 304"
+      ],
+      [
+        "Polyethylene HDPE",
+        "Silicon Carbide (SiC)",
+        "Stainless Steel 316",
+        "Zirconia Ceramic (ZrO2)"
+      ],
+      [
+        "Aluminum 7075",
+        "Copper",
+        "Medium Carbon Steel",
+        "Polypropylene"
+      ],
+      [
+        "Carbon Fiber Reinforced Polymer (CFRP)",
+        "Cast Iron",
+        "Glass Fiber Reinforced Polymer (GFRP)",
+        "High Carbon Steel"
+      ],
+      [
+        "Aluminum 6061",
+        "Brass",
+        "Nylon 6/6",
+        "PTFE (Teflon)"
+      ],
+      [
+        "Alumina Ceramic (Al2O3)",
+        "Aluminum Metal Matrix Composite",
+        "Magnesium AZ31",
+        "Titanium Ti-6Al-4V"
+      ]
+    ],
+    "46": [
+      [
+        "Aluminum 6061",
+        "Aluminum Metal Matrix Composite",
+        "Brass",
+        "Medium Carbon Steel"
+      ],
+      [
+        "Nickel Alloy Inconel 625",
+        "Nylon 6/6",
+        "Polyethylene HDPE",
+        "Zirconia Ceramic (ZrO2)"
+      ],
+      [
+        "Cast Iron",
+        "High Carbon Steel",
+        "Low Carbon Steel",
+        "PTFE (Teflon)"
+      ],
+      [
+        "Alumina Ceramic (Al2O3)",
+        "Aluminum 7075",
+        "Copper",
+        "Titanium Ti-6Al-4V"
+      ],
+      [
+        "Magnesium AZ31",
+        "Polycarbonate",
+        "Polypropylene",
+        "Stainless Steel 316"
+      ],
+      [
+        "Carbon Fiber Reinforced Polymer (CFRP)",
+        "Glass Fiber Reinforced Polymer (GFRP)",
+        "Silicon Carbide (SiC)",
+        "Stainless Steel 304"
+      ]
+    ]
+  }
+}

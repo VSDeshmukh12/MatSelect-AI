@@ -1,0 +1,13 @@
+rank,grade,next_grade,next_rank,gap,exact_tie,close,order_kept_share,unstable
+6,Low Carbon Steel,Stainless Steel 316,7,0.002368,False,True,0.766,True
+7,Stainless Steel 316,Stainless Steel 304,8,0.000686,False,True,0.568,True
+8,Stainless Steel 304,Glass Fiber Reinforced Polymer (GFRP),9,0.002839,False,True,0.734,True
+9,Glass Fiber Reinforced Polymer (GFRP),Nickel Alloy Inconel 625,10,0.008012,False,True,0.9,False
+12,Magnesium AZ31,Zirconia Ceramic (ZrO2),13,0.002817,False,True,0.766,True
+13,Zirconia Ceramic (ZrO2),Aluminum 6061,14,0.001491,False,True,0.626,True
+14,Aluminum 6061,Brass,15,0.001518,False,True,0.64,True
+18,Polyethylene HDPE,Polypropylene,19,0.005292,False,True,1.0,False
+19,Polypropylene,Nylon 6/6,20,0.003248,False,True,1.0,False
+20,Nylon 6/6,Alumina Ceramic (Al2O3),21,0.000937,False,True,0.604,True
+21,Alumina Ceramic (Al2O3),Copper,22,0.000166,False,True,0.452,True
+22,Copper,Polycarbonate,23,0.005734,False,True,0.988,False
